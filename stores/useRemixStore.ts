@@ -150,7 +150,7 @@ export const useRemixStore = create<RemixState>((set, get) => ({
     }
     const credits = [
       `Remix Pack: ${filename}`,
-      `Generated with PlanetBloxd Remix Studio (https://www.planetbloxd.com)`,
+      `Generated with PlanetBloxd Remix Studio (https://planet-bloxd.vercel.app)`,
       `Date: ${new Date().toLocaleDateString()}`,
       ``,
       `--- Credits ---`,
@@ -162,7 +162,7 @@ export const useRemixStore = create<RemixState>((set, get) => ({
     zip.file('credits.txt', credits);
     const description = [
       `A custom remix pack created with PlanetBloxd.`,
-      `Made with PlanetBloxd - https://www.planetbloxd.com`,
+      `Made with PlanetBloxd - https://planet-bloxd.vercel.app`,
       ``,
       `Includes assets from: ${Array.from(authors).join(', ')}`
     ].join('\r\n');

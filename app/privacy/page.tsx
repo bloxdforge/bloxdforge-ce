@@ -21,7 +21,7 @@ export const metadata: Metadata = {
   title: 'Privacy Policy',
   description: 'PlanetBloxd Privacy Policy - Learn how we collect, use, and safeguard your information with a privacy-first, minimal-data approach.',
   alternates: {
-    canonical: 'https://www.planetbloxd.com/privacy',
+    canonical: 'https://planet-bloxd.vercel.app/privacy',
   },
   robots: {
     index: true,

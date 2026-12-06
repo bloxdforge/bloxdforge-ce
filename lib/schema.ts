@@ -295,7 +295,7 @@ export const HOWTO_SCHEMAS: Record<string, object> = {
     "@type": "HowTo",
     "name": "How to Make a Bloxd.io Texture Pack",
     "description": "Step-by-step guide to create custom texture packs for Bloxd.io using PlanetBloxd's texture creator.",
-    "image": "https://www.planetbloxd.com/og-image.png",
+    "image": "https://planet-bloxd.vercel.app/og-image.png",
     "totalTime": "PT30M",
     "estimatedCost": {
       "@type": "MonetaryAmount",
@@ -344,7 +344,7 @@ export const HOWTO_SCHEMAS: Record<string, object> = {
     "@type": "HowTo",
     "name": "How to Write Scripts in Bloxd.io",
     "description": "Learn to write JavaScript scripts using Code Blocks in Bloxd.io with the PlanetBloxd AI assistant.",
-    "image": "https://www.planetbloxd.com/og-image.png",
+    "image": "https://planet-bloxd.vercel.app/og-image.png",
     "totalTime": "PT1H",
     "step": [
       {
@@ -384,7 +384,7 @@ export const HOWTO_SCHEMAS: Record<string, object> = {
     "@type": "HowTo",
     "name": "How to Boost FPS in Bloxd.io",
     "description": "Optimize Bloxd.io performance and reduce lag with these FPS boost tips.",
-    "image": "https://www.planetbloxd.com/og-image.png",
+    "image": "https://planet-bloxd.vercel.app/og-image.png",
     "totalTime": "PT15M",
     "step": [
       {
@@ -424,7 +424,7 @@ export const HOWTO_SCHEMAS: Record<string, object> = {
     "@type": "HowTo",
     "name": "How to Create 3D Models for Bloxd.io",
     "description": "Create custom 3D GLB models for Bloxd.io using Blockbench.",
-    "image": "https://www.planetbloxd.com/og-image.png",
+    "image": "https://planet-bloxd.vercel.app/og-image.png",
     "totalTime": "PT1H30M",
     "tool": [{
       "@type": "HowToTool",
@@ -468,7 +468,7 @@ export const HOWTO_SCHEMAS: Record<string, object> = {
     "@type": "HowTo",
     "name": "How to Play Bloxd.io - Getting Started",
     "description": "Complete beginner's guide to playing Bloxd.io, learning controls, and basic gameplay.",
-    "image": "https://www.planetbloxd.com/og-image.png",
+    "image": "https://planet-bloxd.vercel.app/og-image.png",
     "totalTime": "PT20M",
     "step": [
       {

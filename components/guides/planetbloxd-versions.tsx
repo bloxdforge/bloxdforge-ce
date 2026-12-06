@@ -82,7 +82,7 @@ export default function PlanetBloxdVersionsGuide() {
           This wasn&apos;t a falling out. We just wanted to build different things, and that&apos;s okay. Sometimes creative partnerships evolve, and people need space to explore their own ideas. The split didn&apos;t affect our personal relationship - we&apos;re still connected, still supportive of each other - but our projects took different paths.
         </p>
         <p className="mb-4">
-          If you&apos;re here at <a href="https://planetbloxd.com" className="text-primary hover:underline">planetbloxd.com</a>, you&apos;re on the current platform. This is the one I&apos;m actively developing and maintaining. The rebranded v3 is its own thing now, with its own vision, and I wish them nothing but the best moving forward.
+          If you&apos;re here at <a href="https://planet-bloxd.vercel.app" className="text-primary hover:underline">planet-bloxd.vercel.app</a>, you&apos;re on the current platform. This is the one I&apos;m actively developing and maintaining. The rebranded v3 is its own thing now, with its own vision, and I wish them nothing but the best moving forward.
         </p>
       </section>
       <section>

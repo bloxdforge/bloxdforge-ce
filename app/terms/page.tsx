@@ -21,7 +21,7 @@ export const metadata: Metadata = {
   title: 'Terms of Service',
   description: 'PlanetBloxd Terms of Service - Review the terms and conditions governing your use of PlanetBloxd, a community-created utility tool for Bloxd.io.',
   alternates: {
-    canonical: 'https://www.planetbloxd.com/terms',
+    canonical: 'https://planet-bloxd.vercel.app/terms',
   },
   robots: {
     index: true,

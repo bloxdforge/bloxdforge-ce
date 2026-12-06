@@ -145,7 +145,7 @@ export async function GET(req: NextRequest) {
             <span style={{ fontSize: 24, color: '#fff', fontWeight: 600 }}>{author}</span>
           </div>
           <div style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
-            <span style={{ fontSize: 20, color: '#737373' }}>Available on planetbloxd.com</span>
+            <span style={{ fontSize: 20, color: '#737373' }}>Available on planet-bloxd.vercel.app</span>
           </div>
         </div>
       </div>

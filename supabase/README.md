@@ -45,8 +45,8 @@ Storage buckets: `assets` (public) and `avatars` (public, 5 MB limit).
 PlanetBloxd uses passwordless **magic-link** sign-in (`supabase.auth.signInWithOtp`). Configure
 Auth in the Supabase dashboard:
 
-- **Site URL:** `https://www.planetbloxd.com`
-- **Redirect URLs:** add `https://www.planetbloxd.com/**` and `http://localhost:3000/**` for local dev.
+- **Site URL:** `https://planet-bloxd.vercel.app`
+- **Redirect URLs:** add `https://planet-bloxd.vercel.app/**` and `http://localhost:3000/**` for local dev.
 
 ## Graceful degradation
 

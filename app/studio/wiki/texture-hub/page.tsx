@@ -28,12 +28,12 @@ export const metadata: Metadata = {
     'bloxd texture tutorial',
   ],
   alternates: {
-    canonical: 'https://www.planetbloxd.com/studio/wiki/texture-hub',
+    canonical: 'https://planet-bloxd.vercel.app/studio/wiki/texture-hub',
   },
   openGraph: {
     title: 'Texture Creation Hub - Complete Guide to Bloxd.io Textures',
     description: 'Everything you need to create custom textures for Bloxd.io. From pixel art basics to 3D modeling and optimization.',
-    url: 'https://www.planetbloxd.com/studio/wiki/texture-hub',
+    url: 'https://planet-bloxd.vercel.app/studio/wiki/texture-hub',
     type: 'website',
   },
 };

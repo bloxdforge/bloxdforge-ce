@@ -56,7 +56,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
       title: baseMetadata.title || guide.title,
       description: baseMetadata.description || guide.description,
       type: 'article',
-      url: `https://www.planetbloxd.com/studio/wiki/guides/${slug}`,
+      url: `https://planet-bloxd.vercel.app/studio/wiki/guides/${slug}`,
       images: ['/og-image.png'],
       publishedTime: guide.dateFull,
       modifiedTime: guide.dateFull,
@@ -98,22 +98,22 @@ export default async function GuidePage({ params }: { params: Promise<{ slug: st
     "author": {
       "@type": "Organization",
       "name": "PlanetBloxd",
-      "url": "https://www.planetbloxd.com"
+      "url": "https://planet-bloxd.vercel.app"
     },
     "publisher": {
       "@type": "Organization",
       "name": "PlanetBloxd",
-      "url": "https://www.planetbloxd.com",
+      "url": "https://planet-bloxd.vercel.app",
       "logo": {
         "@type": "ImageObject",
-        "url": "https://www.planetbloxd.com/logo.svg"
+        "url": "https://planet-bloxd.vercel.app/logo.svg"
       }
     },
     "mainEntityOfPage": {
       "@type": "WebPage",
-      "@id": `https://www.planetbloxd.com/studio/wiki/guides/${slug}`
+      "@id": `https://planet-bloxd.vercel.app/studio/wiki/guides/${slug}`
     },
-    "image": "https://www.planetbloxd.com/og-image.png",
+    "image": "https://planet-bloxd.vercel.app/og-image.png",
     "keywords": guide.targetKeyword,
     "articleSection": guide.type === "blog" ? "Blog" : "Guides"
   };
@@ -125,25 +125,25 @@ export default async function GuidePage({ params }: { params: Promise<{ slug: st
         "@type": "ListItem",
         "position": 1,
         "name": "Home",
-        "item": "https://www.planetbloxd.com"
+        "item": "https://planet-bloxd.vercel.app"
       },
       {
         "@type": "ListItem",
         "position": 2,
         "name": "Studio",
-        "item": "https://www.planetbloxd.com/studio"
+        "item": "https://planet-bloxd.vercel.app/studio"
       },
       {
         "@type": "ListItem",
         "position": 3,
         "name": "Wiki",
-        "item": "https://www.planetbloxd.com/studio/wiki"
+        "item": "https://planet-bloxd.vercel.app/studio/wiki"
       },
       {
         "@type": "ListItem",
         "position": 4,
         "name": guide.title,
-        "item": `https://www.planetbloxd.com/studio/wiki/guides/${slug}`
+        "item": `https://planet-bloxd.vercel.app/studio/wiki/guides/${slug}`
       }
     ]
   };

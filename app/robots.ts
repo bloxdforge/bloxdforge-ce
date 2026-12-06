@@ -34,7 +34,7 @@ export default function robots(): MetadataRoute.Robots {
         disallow: ['/studio/play/', '/studio/settings/', '/api/'],
       },
     ],
-    sitemap: 'https://www.planetbloxd.com/sitemap.xml',
-    host: 'https://www.planetbloxd.com',
+    sitemap: 'https://planet-bloxd.vercel.app/sitemap.xml',
+    host: 'https://planet-bloxd.vercel.app',
   }
 }

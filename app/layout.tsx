@@ -25,7 +25,7 @@ export const viewport: Viewport = {
   initialScale: 1,
 };
 export const metadata: Metadata = {
-  metadataBase: new URL('https://www.planetbloxd.com'),
+  metadataBase: new URL('https://planet-bloxd.vercel.app'),
   title: {
     template: '%s | PlanetBloxd',
     default: 'PlanetBloxd: #1 Bloxd.io Texture Packs, Scripts & World Tools',
@@ -78,12 +78,12 @@ export const metadata: Metadata = {
   openGraph: {
     title: "PlanetBloxd - The Ultimate Bloxd.io Utility Suite",
     description: "Create texture packs, write scripts with AI, and download community mods for Bloxd.io. Free browser-based tools trusted by thousands of players.",
-    url: 'https://www.planetbloxd.com',
+    url: 'https://planet-bloxd.vercel.app',
     siteName: "PlanetBloxd",
     locale: "en_US",
     type: "website",
     images: [{
-      url: 'https://www.planetbloxd.com/opengraph-image.png',
+      url: 'https://planet-bloxd.vercel.app/opengraph-image.png',
       width: 1200,
       height: 630,
       alt: 'PlanetBloxd - The Ultimate Bloxd.io Utility Suite',
@@ -95,7 +95,7 @@ export const metadata: Metadata = {
     description: 'Create custom texture packs, write scripts with AI, and explore community mods. The #1 platform for Bloxd.io players.',
     creator: '@planetbloxd',
     site: '@planetbloxd',
-    images: ['https://www.planetbloxd.com/opengraph-image.png'],
+    images: ['https://planet-bloxd.vercel.app/opengraph-image.png'],
   },
   appleWebApp: {
     capable: true,
@@ -114,21 +114,21 @@ const websiteSchema = {
   "@type": "WebSite",
   "name": "PlanetBloxd",
   "alternateName": "PlanetBloxd",
-  "url": "https://www.planetbloxd.com/",
+  "url": "https://planet-bloxd.vercel.app/",
   "description": "The ultimate utility suite for Bloxd.io - Create texture packs, write scripts, and download community mods.",
   "inLanguage": "en-US",
   "publisher": {
     "@type": "Organization",
     "name": "PlanetBloxd",
-    "url": "https://www.planetbloxd.com",
+    "url": "https://planet-bloxd.vercel.app",
     "logo": {
       "@type": "ImageObject",
-      "url": "https://www.planetbloxd.com/logo.svg",
+      "url": "https://planet-bloxd.vercel.app/logo.svg",
       "width": 500,
       "height": 500
     },
     "sameAs": [
-      "https://planetbloxd.com",
+      "https://planet-bloxd.vercel.app",
       "https://github.com/planetbloxd",
       "https://twitter.com/planetbloxd"
     ]
@@ -137,7 +137,7 @@ const websiteSchema = {
     "@type": "SearchAction",
     "target": {
       "@type": "EntryPoint",
-      "urlTemplate": "https://www.planetbloxd.com/studio/workshop?q={search_term_string}"
+      "urlTemplate": "https://planet-bloxd.vercel.app/studio/workshop?q={search_term_string}"
     },
     "query-input": "required name=search_term_string"
   }
@@ -147,7 +147,7 @@ const softwareAppSchema = {
   "@type": "WebApplication",
   "name": "PlanetBloxd",
   "description": "Browser-based utility suite for Bloxd.io with texture editor, script writer, and community workshop.",
-  "url": "https://www.planetbloxd.com",
+  "url": "https://planet-bloxd.vercel.app",
   "applicationCategory": "GameApplication",
   "operatingSystem": "Any (Web Browser)",
   "browserRequirements": "Requires JavaScript. Requires HTML5.",
@@ -180,31 +180,31 @@ const breadcrumbSchema = {
       "@type": "ListItem",
       "position": 1,
       "name": "Home",
-      "item": "https://www.planetbloxd.com/"
+      "item": "https://planet-bloxd.vercel.app/"
     },
     {
       "@type": "ListItem",
       "position": 2,
       "name": "Studio",
-      "item": "https://www.planetbloxd.com/studio"
+      "item": "https://planet-bloxd.vercel.app/studio"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Workshop",
-      "item": "https://www.planetbloxd.com/studio/workshop"
+      "item": "https://planet-bloxd.vercel.app/studio/workshop"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Creator",
-      "item": "https://www.planetbloxd.com/studio/creator"
+      "item": "https://planet-bloxd.vercel.app/studio/creator"
     },
     {
       "@type": "ListItem",
       "position": 5,
       "name": "Resources",
-      "item": "https://www.planetbloxd.com/studio/wiki"
+      "item": "https://planet-bloxd.vercel.app/studio/wiki"
     }
   ]
 };
@@ -232,7 +232,7 @@ export default function RootLayout({
         <link rel="icon" href="/logo.svg" type="image/svg+xml" sizes="any" />
         <link rel="icon" href="/logo.svg" type="image/svg+xml" />
         <link rel="apple-touch-icon" href="/logo.svg" />
-        <link rel="canonical" href="https://www.planetbloxd.com/" />
+        <link rel="canonical" href="https://planet-bloxd.vercel.app/" />
         <meta name="theme-color" content="#7c5cff" />
         <meta name="msapplication-TileColor" content="#0a0a0a" />
         <meta name="msapplication-config" content="/browserconfig.xml" />

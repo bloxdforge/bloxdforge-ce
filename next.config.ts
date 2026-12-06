@@ -122,17 +122,6 @@ const nextConfig: NextConfig = {
   },
   async redirects() {
     return [
-      {
-        source: '/:path*',
-        has: [
-          {
-            type: 'host',
-            value: 'planetbloxd.com',
-          },
-        ],
-        destination: 'https://www.planetbloxd.com/:path*',
-        permanent: true,
-      },
       { source: '/app', destination: '/studio', permanent: true },
       { source: '/mobile', destination: '/studio', permanent: true },
       { source: '/app/assets/:path*', destination: '/studio/workshop', permanent: true },

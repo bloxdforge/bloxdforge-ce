@@ -28,12 +28,12 @@ export const metadata: Metadata = {
     'bloxd.io script guide',
   ],
   alternates: {
-    canonical: 'https://www.planetbloxd.com/studio/wiki/scripting-hub',
+    canonical: 'https://planet-bloxd.vercel.app/studio/wiki/scripting-hub',
   },
   openGraph: {
     title: 'Scripting Hub - Learn Bloxd.io Code Blocks API',
     description: 'Master Bloxd.io scripting with Code Blocks API tutorials and AI-assisted development tools.',
-    url: 'https://www.planetbloxd.com/studio/wiki/scripting-hub',
+    url: 'https://planet-bloxd.vercel.app/studio/wiki/scripting-hub',
     type: 'website',
   },
 };
