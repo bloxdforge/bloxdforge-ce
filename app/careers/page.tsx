@@ -31,12 +31,12 @@ export default function CareersPage() {
                 <Image
                   loader={imageKitLoader}
                   src="/logo.svg"
-                  alt="BloxdForge Logo"
+                  alt="PlanetBloxd Logo"
                   fill
                   className="object-contain"
                 />
               </div>
-              <span className="font-semibold text-sm text-white">BloxdForge</span>
+              <span className="font-semibold text-sm text-white">PlanetBloxd</span>
             </Link>
             <span className="text-white/10 text-sm">/</span>
             <span className="text-sm text-white/50">Careers</span>
@@ -58,12 +58,12 @@ export default function CareersPage() {
             <br className="hidden md:block" /> players rely on every month.
           </h1>
           <p className="text-base md:text-lg text-white/45 leading-relaxed max-w-2xl">
-            BloxdForge is the #1 utility platform for the Bloxd.io community.
+            PlanetBloxd is the #1 utility platform for the Bloxd.io community.
             We&apos;re looking for people who care about craft and want to ship
             work that gets used.
           </p>
           <p className="text-sm text-white/35 leading-relaxed max-w-2xl mt-4">
-            BloxdForge is a community-driven open-source project. These are
+            PlanetBloxd is a community-driven open-source project. These are
             volunteer contributor roles &mdash; no salary, but genuine impact,
             real users, and work you can point to.
           </p>

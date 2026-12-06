@@ -44,7 +44,7 @@ export default function GeneralSettings() {
   } = useSettingsStore();
   return (
     <div className="space-y-6">
-      <SectionHeader title="Performance Mode" description="Optimize BloxdForge for your device." />
+      <SectionHeader title="Performance Mode" description="Optimize PlanetBloxd for your device." />
       <div className={`p-6 rounded-2xl border transition-all ${ecoMode ? 'bg-green-900/10 border-green-500/30' : 'bg-background border-surface-border'}`}>
         <div className="flex items-center justify-between gap-4">
           <div className="space-y-1">

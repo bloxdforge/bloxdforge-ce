@@ -287,8 +287,8 @@ const markdownComponents = {
 export default function WorldToolsClient() {
   const isMobile = useMediaQuery("(max-width: 768px)");
   interface ScriptTab { id: string; name: string; code: string; modified?: boolean; }
-  const TABS_KEY = 'bloxdforge_script_tabs';
-  const STARTER_CODE = "api.sendMessage(myId, 'Hello from BloxdForge');\n";
+  const TABS_KEY = 'planetbloxd_script_tabs';
+  const STARTER_CODE = "api.sendMessage(myId, 'Hello from PlanetBloxd');\n";
   const [tabs, setTabs] = useState<ScriptTab[]>([]);
   const [activeTabId, setActiveTabId] = useState<string | null>(null);
   const tabsRef = useRef<ScriptTab[]>([]);
@@ -317,7 +317,7 @@ export default function WorldToolsClient() {
         }
       }
     } catch {}
-    const legacy = localStorage.getItem("bloxdforge_current_script");
+    const legacy = localStorage.getItem("planetbloxd_current_script");
     const firstTab: ScriptTab = { id: 'tab-1', name: 'Script 1', code: legacy || STARTER_CODE };
     setTabs([firstTab]);
     setActiveTabId(firstTab.id);
@@ -383,7 +383,7 @@ export default function WorldToolsClient() {
     const refresh = () => {
       setCustomModels(loadCustomModels());
       try {
-        setHasCustomKey(Boolean(localStorage.getItem("bloxdforge_nvidia_key")?.trim()));
+        setHasCustomKey(Boolean(localStorage.getItem("planetbloxd_nvidia_key")?.trim()));
       } catch {
         setHasCustomKey(false);
       }
@@ -392,9 +392,9 @@ export default function WorldToolsClient() {
     const onCustom = () => setCustomModels(loadCustomModels());
     const onStorage = (e: StorageEvent) => {
       if (e.key === CUSTOM_MODELS_KEY || e.key === null) setCustomModels(loadCustomModels());
-      if (e.key === "bloxdforge_nvidia_key" || e.key === null) {
+      if (e.key === "planetbloxd_nvidia_key" || e.key === null) {
         try {
-          setHasCustomKey(Boolean(localStorage.getItem("bloxdforge_nvidia_key")?.trim()));
+          setHasCustomKey(Boolean(localStorage.getItem("planetbloxd_nvidia_key")?.trim()));
         } catch {
           setHasCustomKey(false);
         }
@@ -413,7 +413,7 @@ export default function WorldToolsClient() {
   const allChatModels = useMemo(() => [...AI_MODELS, ...availableCustomModels], [availableCustomModels]);
   const getChatModelLabel = useCallback((modelId: string) => {
     const builtIn = AI_MODELS.find(m => m.id === modelId);
-    if (builtIn) return `BloxdForge ${builtIn.name}`;
+    if (builtIn) return `PlanetBloxd ${builtIn.name}`;
     const custom = availableCustomModels.find(m => m.id === modelId);
     if (custom) return custom.name;
     return "AI";
@@ -1823,7 +1823,7 @@ export default function WorldToolsClient() {
                                             onClick={() => handleTryAgain(m.id, idx)} 
                                             className="w-full text-left px-3 py-1.5 text-[11px] hover:bg-surface-hover hover:text-foreground rounded transition-colors"
                                           >
-                                            BloxdForge {m.name}
+                                            PlanetBloxd {m.name}
                                           </button>
                                         ))}
                                         {availableCustomModels.length > 0 && (
@@ -1969,7 +1969,7 @@ export default function WorldToolsClient() {
                               title={m.id}
                               className={`w-full text-left px-3 py-2 text-xs rounded-md transition-colors ${selectedModel === m.id ? 'bg-primary/10 text-primary font-medium' : 'text-text-muted hover:bg-surface hover:text-foreground'}`}
                             >
-                              BloxdForge {m.name}
+                              PlanetBloxd {m.name}
                             </button>
                           ))}
                           {availableCustomModels.length > 0 && (

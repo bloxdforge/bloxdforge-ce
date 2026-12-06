@@ -98,7 +98,7 @@ export default function PlayClient() {
     } catch (e) {
       console.error("Failed to parse data from localStorage", e);
     }
-    const hasSeenOnboarding = localStorage.getItem('bloxdforge_play_onboarding');
+    const hasSeenOnboarding = localStorage.getItem('planetbloxd_play_onboarding');
     if (!hasSeenOnboarding) {
       setShowOnboarding(true);
     } else {
@@ -131,7 +131,7 @@ export default function PlayClient() {
   const finishOnboarding = () => {
     setShowOnboarding(false);
     setIsSidebarOpen(true);
-    localStorage.setItem('bloxdforge_play_onboarding', 'true');
+    localStorage.setItem('planetbloxd_play_onboarding', 'true');
   };
   const toggleSidebar = () => setIsSidebarOpen(!isSidebarOpen);
   const toggleFloating = (toolId: string) => {

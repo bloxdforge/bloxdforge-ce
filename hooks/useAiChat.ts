@@ -21,8 +21,8 @@ import { DOC_FILES } from "@/lib/docs";
 import { lintCode } from '@/lib/bloxd-linter';
 import { findBraceImbalance } from '@/lib/tool-args';
 import { AiToneId } from "@/lib/ai-models";
-const MAX_RECURSION_KEY = 'bloxdforge_ai_max_recursion_depth';
-const MAX_REPEATED_TOOLS_KEY = 'bloxdforge_ai_max_repeated_tool_calls';
+const MAX_RECURSION_KEY = 'planetbloxd_ai_max_recursion_depth';
+const MAX_REPEATED_TOOLS_KEY = 'planetbloxd_ai_max_repeated_tool_calls';
 const DEFAULT_MAX_RECURSION = 20;
 const DEFAULT_MAX_REPEATED = 10;
 function getNumberSetting(key: string, fallback: number) {
@@ -439,7 +439,7 @@ export function useAiChat({
     const toolCallsFromStream: { id: string; name: string; args: Record<string, unknown> }[] = [];
     const toolParseErrors: { id: string; name: string; error: string }[] = [];
     try {
-      const storedKey = localStorage.getItem("bloxdforge_nvidia_key");
+      const storedKey = localStorage.getItem("planetbloxd_nvidia_key");
       abortControllerRef.current = new AbortController();
       const response = await fetch("/api/ai", {
         method: "POST",

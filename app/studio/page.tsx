@@ -145,7 +145,7 @@ const ALL_TOOLS: ToolItem[] = [
       const top = window.screenY + (window.outerHeight - popupHeight) / 2;
       window.open(
         '/recorder',
-        'bloxdforge_recorder',
+        'planetbloxd_recorder',
         `width=${popupWidth},height=${popupHeight},left=${left},top=${top},noopener,noreferrer`
       );
     }
@@ -164,7 +164,7 @@ const ALL_TOOLS: ToolItem[] = [
     id: 'settings',
     href: '/studio/settings',
     title: 'Settings',
-    desc: 'Configure BloxdForge.',
+    desc: 'Configure PlanetBloxd.',
     icon: <Settings className="w-6 h-6" />,
     color: 'from-gray-500/20 to-slate-500/10',
     iconColor: 'text-text-muted',
@@ -180,7 +180,7 @@ export default function StudioLauncher() {
   const [previewSchematic, setPreviewSchematic] = useState<BuildItem | null>(null);
   useEffect(() => {
     try {
-      const savedConfig = localStorage.getItem("bloxdforge_launcher_config");
+      const savedConfig = localStorage.getItem("planetbloxd_launcher_config");
       if (savedConfig) {
         const parsed = JSON.parse(savedConfig) as SavedToolConfig[];
         setTools(prev => prev.map(t => {
@@ -190,11 +190,11 @@ export default function StudioLauncher() {
       }
     } catch (e) {
       console.error("Failed to parse launcher config from localStorage", e);
-      localStorage.removeItem("bloxdforge_launcher_config");
+      localStorage.removeItem("planetbloxd_launcher_config");
     }
   }, []);
   const saveConfig = () => {
-    localStorage.setItem("bloxdforge_launcher_config", JSON.stringify(tools.map(t => ({ id: t.id, visible: t.visible }))));
+    localStorage.setItem("planetbloxd_launcher_config", JSON.stringify(tools.map(t => ({ id: t.id, visible: t.visible }))));
     setIsEditing(false);
   };
   const toggleTool = (id: string) => {

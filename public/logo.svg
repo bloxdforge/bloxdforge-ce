@@ -1,3 +1,28 @@
-<svg width="450" height="450" viewBox="0 0 450 243" fill="none" xmlns="http://www.w3.org/2000/svg">
-<path d="M449.414 51H448.914C363.242 50.9172 333.891 104.056 336.912 137.455C338.437 154.318 340.664 169.672 350.385 184.074C360.105 198.477 377.367 211.992 409.104 225.037L409.414 225.165V243H323.421L323.414 242.507C323.086 216.864 312.649 203.643 301.69 196.873C290.689 190.076 279.094 189.739 276.463 189.998C273.716 190.268 263.384 190.399 253.39 196.944C243.429 203.467 233.724 216.424 232.413 242.525L232.39 243H164.414V225.232L164.637 225.084C203.212 199.37 219.818 170.896 217.415 137.536C216.212 120.843 210.435 108.198 198.958 99.1094C187.458 90.0018 170.175 84.416 145.864 81.9971L145.414 81.9531V0H449.414V51ZM122.414 69.0459L121.87 68.998C83.5119 65.6405 58.4562 60.3606 40.3428 51.7734C22.2029 43.1737 11.0606 31.2739 0.493164 14.7695L0 14H122.414V69.0459Z" fill="#FF790A"/>
+<svg width="512" height="512" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="pbBg" cx="50%" cy="36%" r="78%">
+      <stop offset="0%" stop-color="#2a1f5e"/>
+      <stop offset="55%" stop-color="#15102e"/>
+      <stop offset="100%" stop-color="#0a0a0a"/>
+    </radialGradient>
+    <linearGradient id="pbPlanet" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#9b7cff"/>
+      <stop offset="55%" stop-color="#7c5cff"/>
+      <stop offset="100%" stop-color="#5a3df0"/>
+    </linearGradient>
+    <linearGradient id="pbRing" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#22d3ee"/>
+      <stop offset="100%" stop-color="#7c5cff"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="116" fill="url(#pbBg)"/>
+  <g transform="rotate(-22 256 256)">
+    <ellipse cx="256" cy="256" rx="176" ry="58" fill="none" stroke="url(#pbRing)" stroke-width="14" stroke-opacity="0.95"/>
+  </g>
+  <circle cx="256" cy="256" r="98" fill="url(#pbPlanet)"/>
+  <circle cx="224" cy="224" r="36" fill="#ffffff" fill-opacity="0.18"/>
+  <circle cx="124" cy="120" r="5" fill="#ffffff" fill-opacity="0.85"/>
+  <circle cx="402" cy="146" r="4" fill="#ffffff" fill-opacity="0.6"/>
+  <circle cx="384" cy="384" r="6" fill="#ffffff" fill-opacity="0.7"/>
+  <circle cx="140" cy="388" r="3" fill="#ffffff" fill-opacity="0.5"/>
 </svg>

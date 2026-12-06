@@ -21,7 +21,7 @@ interface PersistedFile {
   path: string;
   content: string;
 }
-interface BloxdForgeDB extends DBSchema {
+interface PlanetBloxdDB extends DBSchema {
   texture_packs: {
     key: string;
     value: PersistedFile[];
@@ -31,13 +31,13 @@ interface BloxdForgeDB extends DBSchema {
     value: unknown;
   }
 }
-let dbPromise: Promise<IDBPDatabase<BloxdForgeDB>> | null = null;
+let dbPromise: Promise<IDBPDatabase<PlanetBloxdDB>> | null = null;
 const getDb = () => {
   if (typeof window === 'undefined') {
     throw new Error('idb.getDb() called in SSR context (this is a bug)');
   }
   if (!dbPromise) {
-    dbPromise = openDB<BloxdForgeDB>('bloxdforge-creator-db', 2, {
+    dbPromise = openDB<PlanetBloxdDB>('planetbloxd-creator-db', 2, {
       upgrade(db, oldVersion) {
         if (oldVersion < 1) {
             db.createObjectStore('texture_packs');

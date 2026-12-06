@@ -15,13 +15,13 @@
  */
 
 import { Check, X } from "lucide-react";
-export default function WhyChooseBloxdForge() {
+export default function WhyChoosePlanetBloxd() {
   return (
     <div className="space-y-8 text-gray-300">
       <section>
-        <h2 className="text-2xl font-bold text-white mb-4">Why you should choose BloxdForge: Feature Comparison</h2>
+        <h2 className="text-2xl font-bold text-white mb-4">Why you should choose PlanetBloxd: Feature Comparison</h2>
         <p className="mb-4">
-          When exploring tools for Bloxd.io creation and gameplay, you&apos;ll find several platforms available, each with their own approach and feature set. BloxdForge, Bloxdhub, and Bloxdium are three of the most well-known options in the community.
+          When exploring tools for Bloxd.io creation and gameplay, you&apos;ll find several platforms available, each with their own approach and feature set. PlanetBloxd, Bloxdhub, and Bloxdium are three of the most well-known options in the community.
         </p>
         <p className="mb-4">
           This guide provides a detailed comparison of features across these platforms to help you understand what each one offers. Whether you&apos;re a texture artist, script writer, builder, or casual player, different tools serve different needs. We&apos;ve focused on the features that matter most to creators and players based on our codebase and publicly available information about the other platforms.
@@ -34,7 +34,7 @@ export default function WhyChooseBloxdForge() {
             <thead>
               <tr className="bg-background">
                 <th className="p-2 border border-surface-border text-left">Feature</th>
-                <th className="p-2 border border-surface-border text-center">BloxdForge</th>
+                <th className="p-2 border border-surface-border text-center">PlanetBloxd</th>
                 <th className="p-2 border border-surface-border text-center">Bloxdhub</th>
                 <th className="p-2 border border-surface-border text-center">Bloxdium</th>
               </tr>
@@ -172,7 +172,7 @@ export default function WhyChooseBloxdForge() {
           Each platform serves different needs within the Bloxd.io ecosystem. Your choice depends on what you want to accomplish.
         </p>
         <p className="mb-4">
-          If you&apos;re focused on creating textures, writing scripts, building structures, or want an all-in-one toolkit with offline capabilities and AI assistance, BloxdForge provides a comprehensive creative suite. The integrated workflow means everything from texture creation to script editing to build visualization happens in one place.
+          If you&apos;re focused on creating textures, writing scripts, building structures, or want an all-in-one toolkit with offline capabilities and AI assistance, PlanetBloxd provides a comprehensive creative suite. The integrated workflow means everything from texture creation to script editing to build visualization happens in one place.
         </p>
         <p className="mb-4">
           Bloxdhub offers documentation and community features that may appeal to users looking for those specific resources. Bloxdium provides community feedback mechanisms and asset sharing capabilities.

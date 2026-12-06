@@ -26,5 +26,5 @@ export const FORGE_RENDER_INFO = {
   version: latestForgeRenderChangelogEntry?.version ?? CHANGELOG[0]?.version ?? 'Unknown',
   changelogLink: CHANGELOG_LINK,
   lastUpdated: latestForgeRenderChangelogEntry?.date ?? CHANGELOG[0]?.date ?? 'Unknown',
-  copyrightLabel: `\u00A9 ${new Date().getFullYear()} BloxdForge`,
+  copyrightLabel: `\u00A9 ${new Date().getFullYear()} PlanetBloxd`,
 };

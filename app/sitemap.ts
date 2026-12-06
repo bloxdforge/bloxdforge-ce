@@ -16,7 +16,7 @@
 
 import { MetadataRoute } from 'next'
 export default function sitemap(): MetadataRoute.Sitemap {
-  const baseUrl = 'https://www.bloxdforge.com'
+  const baseUrl = 'https://www.planetbloxd.com'
   const currentDate = new Date().toISOString().split('T')[0]
   const staticPages = [
     {

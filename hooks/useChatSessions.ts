@@ -61,16 +61,16 @@ export function useChatSessions() {
   }, []);
   useEffect(() => {
     try {
-      const savedOrder = localStorage.getItem("bloxdforge_chat_session_order");
-      const savedSessions = localStorage.getItem("bloxdforge_chat_sessions_v2");
-      const savedUnencryptedSessions = localStorage.getItem("bloxdforge_chat_sessions");
+      const savedOrder = localStorage.getItem("planetbloxd_chat_session_order");
+      const savedSessions = localStorage.getItem("planetbloxd_chat_sessions_v2");
+      const savedUnencryptedSessions = localStorage.getItem("planetbloxd_chat_sessions");
       let parsedSessions: Record<string, Session> | null = null;
       /*! SIMPLIFIED START */
       if (savedSessions) {
         parsedSessions = JSON.parse(savedSessions);
       } else if (savedUnencryptedSessions) {
         parsedSessions = JSON.parse(savedUnencryptedSessions);
-        localStorage.removeItem("bloxdforge_chat_sessions");
+        localStorage.removeItem("planetbloxd_chat_sessions");
       }
       /*! SIMPLIFIED END */
       if (parsedSessions && savedOrder) {
@@ -84,9 +84,9 @@ export function useChatSessions() {
       }
     } catch (e) {
       console.error("Failed to load sessions from localStorage, resetting.", e);
-      localStorage.removeItem("bloxdforge_chat_sessions_v2");
-      localStorage.removeItem("bloxdforge_chat_sessions");
-      localStorage.removeItem("bloxdforge_chat_session_order");
+      localStorage.removeItem("planetbloxd_chat_sessions_v2");
+      localStorage.removeItem("planetbloxd_chat_sessions");
+      localStorage.removeItem("planetbloxd_chat_session_order");
     }
     createNewSession();
   }, [createNewSession]);
@@ -94,8 +94,8 @@ export function useChatSessions() {
     if (Object.keys(sessions).length > 0 && sessionOrder.length > 0) {
       /*! SIMPLIFIED START */
       try {
-        localStorage.setItem("bloxdforge_chat_sessions_v2", JSON.stringify(sessions));
-        localStorage.setItem("bloxdforge_chat_session_order", JSON.stringify(sessionOrder));
+        localStorage.setItem("planetbloxd_chat_sessions_v2", JSON.stringify(sessions));
+        localStorage.setItem("planetbloxd_chat_session_order", JSON.stringify(sessionOrder));
       } catch (e) {
         if (e instanceof DOMException && e.name === 'QuotaExceededError') {
           const sessionKeys = Object.keys(sessions);

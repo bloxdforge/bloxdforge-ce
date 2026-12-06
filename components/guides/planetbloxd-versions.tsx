@@ -14,12 +14,12 @@
  *  limitations under the License.
  */
 
-export default function BloxdForgeVersionsGuide() {
+export default function PlanetBloxdVersionsGuide() {
   return (
     <div className="space-y-6 text-gray-300 leading-relaxed">
       <section>
         <p className="mb-4">
-          If you&apos;ve stumbled upon videos or posts about BloxdForge (or at least look like it, we&apos;re sort of stuck with this colour scheme now) that look nothing like its current state or have a different name (I&apos;ll talk about that in a bit), you&apos;re not going crazy. And no, it&apos;s not an April Fool&apos;s joke, although it would be very funny if you&apos;re reading this on April 1st, you&apos;re seeing before your eyes the evolution of BloxdForge, the culmination of years of experimentation, building, and growth.
+          If you&apos;ve stumbled upon videos or posts about PlanetBloxd (or at least look like it, we&apos;re sort of stuck with this colour scheme now) that look nothing like its current state or have a different name (I&apos;ll talk about that in a bit), you&apos;re not going crazy. And no, it&apos;s not an April Fool&apos;s joke, although it would be very funny if you&apos;re reading this on April 1st, you&apos;re seeing before your eyes the evolution of PlanetBloxd, the culmination of years of experimentation, building, and growth.
         </p>
         <p className="mb-4">
           This is the story of how we got here.
@@ -28,7 +28,7 @@ export default function BloxdForgeVersionsGuide() {
       <section>
         <h2 className="text-2xl font-bold text-white mb-4">The Beginning: A Desktop Dream</h2>
         <p className="mb-4">
-          BloxdForge started, surprisingly, as a desktop application – a Python program packaged with PyInstaller (or was it Electron? Even I don&apos;t remember…) that you had to download and install on your computer. It was janky, only worked on Windows, and <strong>extremely</strong> ambitious for what it was: a local, static tool that attempted to work with an online game. If you can&apos;t see where I&apos;m going, it doesn&apos;t work that way. The app was never meant to be. However, no matter how rough it was around the edges, it was enough to prove the concept, and it showed us that people wanted tools like this.
+          PlanetBloxd started, surprisingly, as a desktop application – a Python program packaged with PyInstaller (or was it Electron? Even I don&apos;t remember…) that you had to download and install on your computer. It was janky, only worked on Windows, and <strong>extremely</strong> ambitious for what it was: a local, static tool that attempted to work with an online game. If you can&apos;t see where I&apos;m going, it doesn&apos;t work that way. The app was never meant to be. However, no matter how rough it was around the edges, it was enough to prove the concept, and it showed us that people wanted tools like this.
         </p>
         <p className="mb-4">
           That version hasn&apos;t been updated since December 2024. Nearly two years later (or whenever you&apos;re reading this), most of its features don&apos;t work anymore: the GitHub repos it relied on are long gone, there are countless bugs, and at some point you <em>really</em> can&apos;t just call every bug a feature, and the design (or the lack of it) was just… bad. The installer is still on GitHub if you&apos;re curious (<a href="https://github.com/KHROTU/Bloxd-Forge/tree/main/Bloxd%20Forge" target="_blank" rel="noopener noreferrer" className="text-primary hover:underline">here</a>), but it&apos;s more of a time capsule now than anything else.
@@ -70,7 +70,7 @@ export default function BloxdForgeVersionsGuide() {
           So I rewrote everything. New UI from the ground up. Schematic previews that you could explore. A proper script editor with syntax highlighting. Downloadable community scripts. Comprehensive guides (like this one). A texture studio that was actually pleasant to use. And underneath it all, a tech stack that could grow with the platform instead of holding it back.
         </p>
         <p className="mb-4">
-          This is the version you&apos;re using now. It&apos;s not perfect, and it never will be - there&apos;s always something to improve, always a better way to do things - but it&apos;s mine, and it&apos;s the best version of BloxdForge that&apos;s ever existed.
+          This is the version you&apos;re using now. It&apos;s not perfect, and it never will be - there&apos;s always something to improve, always a better way to do things - but it&apos;s mine, and it&apos;s the best version of PlanetBloxd that&apos;s ever existed.
         </p>
       </section>
       <section>
@@ -82,13 +82,13 @@ export default function BloxdForgeVersionsGuide() {
           This wasn&apos;t a falling out. We just wanted to build different things, and that&apos;s okay. Sometimes creative partnerships evolve, and people need space to explore their own ideas. The split didn&apos;t affect our personal relationship - we&apos;re still connected, still supportive of each other - but our projects took different paths.
         </p>
         <p className="mb-4">
-          If you&apos;re here at <a href="https://bloxdforge.com" className="text-primary hover:underline">bloxdforge.com</a>, you&apos;re on the current platform. This is the one I&apos;m actively developing and maintaining. The rebranded v3 is its own thing now, with its own vision, and I wish them nothing but the best moving forward.
+          If you&apos;re here at <a href="https://planetbloxd.com" className="text-primary hover:underline">planetbloxd.com</a>, you&apos;re on the current platform. This is the one I&apos;m actively developing and maintaining. The rebranded v3 is its own thing now, with its own vision, and I wish them nothing but the best moving forward.
         </p>
       </section>
       <section>
         <h2 className="text-2xl font-bold text-white mb-4">What&apos;s Next</h2>
         <p className="mb-4">
-          I&apos;m constantly updating BloxdForge. New features, bug fixes, performance improvements, UI refinements - it&apos;s an ongoing process. The modern tech stack makes it easier to iterate quickly, to experiment with new ideas, to respond to what the community needs.
+          I&apos;m constantly updating PlanetBloxd. New features, bug fixes, performance improvements, UI refinements - it&apos;s an ongoing process. The modern tech stack makes it easier to iterate quickly, to experiment with new ideas, to respond to what the community needs.
         </p>
         <p className="mb-4">
           {/*! SIMPLIFIED START */}
@@ -96,7 +96,7 @@ export default function BloxdForgeVersionsGuide() {
           {/*! SIMPLIFIED END */}
         </p>
         <p className="mb-4">
-          If you&apos;re using BloxdForge, thank you. Seriously. This project started as a tool I wanted for myself, and it&apos;s grown into something much bigger because people like you found it useful. Every piece of feedback, every bug report, every feature request - it all helps shape what this becomes.
+          If you&apos;re using PlanetBloxd, thank you. Seriously. This project started as a tool I wanted for myself, and it&apos;s grown into something much bigger because people like you found it useful. Every piece of feedback, every bug report, every feature request - it all helps shape what this becomes.
         </p>
         <p className="mb-4">
           This is just the beginning.

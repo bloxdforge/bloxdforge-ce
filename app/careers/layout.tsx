@@ -16,15 +16,15 @@
 
 import type { Metadata } from 'next';
 export const metadata: Metadata = {
-  title: 'Careers | BloxdForge',
-  description: 'Join the BloxdForge community project. Open volunteer (unpaid) roles for Software Engineering and Community Management.',
+  title: 'Careers | PlanetBloxd',
+  description: 'Join the PlanetBloxd community project. Open volunteer (unpaid) roles for Software Engineering and Community Management.',
   alternates: {
-    canonical: 'https://www.bloxdforge.com/careers',
+    canonical: 'https://www.planetbloxd.com/careers',
   },
   openGraph: {
-    title: 'Careers at BloxdForge',
-    description: 'Help build BloxdForge as a community-led hobby project. Current roles are volunteer and unpaid.',
-    url: 'https://www.bloxdforge.com/careers',
+    title: 'Careers at PlanetBloxd',
+    description: 'Help build PlanetBloxd as a community-led hobby project. Current roles are volunteer and unpaid.',
+    url: 'https://www.planetbloxd.com/careers',
     type: 'website',
   },
 };

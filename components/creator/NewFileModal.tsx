@@ -164,7 +164,7 @@ export default function NewFileModal({ onClose }: NewFileModalProps) {
             </div>
             <div className="rounded-lg border border-blue-500/30 bg-blue-500/10 p-3 text-left">
               <p className="text-sm font-semibold text-blue-300">Want to add a 3D model?</p>
-              <p className="text-xs text-gray-300 mt-1">Use <span className="font-semibold">Import File</span> in the left panel and select a <span className="font-mono">.glb</span> file. BloxdForge auto-places it in the <span className="font-mono">models/</span> folder.</p>
+              <p className="text-xs text-gray-300 mt-1">Use <span className="font-semibold">Import File</span> in the left panel and select a <span className="font-mono">.glb</span> file. PlanetBloxd auto-places it in the <span className="font-mono">models/</span> folder.</p>
             </div>
           </div>
         );

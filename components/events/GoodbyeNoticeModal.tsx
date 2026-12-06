@@ -22,10 +22,10 @@ import EventShareButton from "@/components/events/EventShareButton";
 import type { EventModalProps } from "@/components/events/studioEvents";
 const READ_DELAY_MS = 3000;
 const REASONS = [
-  "My vision for BloxdForge has always been a free-to-use, ad-free platform which aims to be the best of its niche. However, providing said service for free (with domain registration costs, LLM credits, etc.) has become increasingly unsustainable.",
-  "BloxdForge peaked in terms of visitors around late 2025, when we were getting nearly 30,000 users per month. This has since seen a sharp decline to around 8,000 users per month, which, while I'm still grateful, makes it hard to justify spending more time on a project that I need to constantly strangle due to its long development history and that is hardly ever \"fun\" to work on.",
-  "Since BloxdForge's initial release in 2023, there have been significant changes to my life, making it increasingly difficult to maintain and update the project at the level of quality I desire. I really don't want to compromise on quality, just to force myself to release something.",
-  "I've just mentally moved on from BloxdForge, Bloxd (the game), and the community in general. The game itself has gone in a development direction which, while I'm sure is profitable for the developers and enjoyable for many players, no longer aligns with my interests and how I hoped it would evolve when I picked it up ~6 years ago.",
+  "My vision for PlanetBloxd has always been a free-to-use, ad-free platform which aims to be the best of its niche. However, providing said service for free (with domain registration costs, LLM credits, etc.) has become increasingly unsustainable.",
+  "PlanetBloxd peaked in terms of visitors around late 2025, when we were getting nearly 30,000 users per month. This has since seen a sharp decline to around 8,000 users per month, which, while I'm still grateful, makes it hard to justify spending more time on a project that I need to constantly strangle due to its long development history and that is hardly ever \"fun\" to work on.",
+  "Since PlanetBloxd's initial release in 2023, there have been significant changes to my life, making it increasingly difficult to maintain and update the project at the level of quality I desire. I really don't want to compromise on quality, just to force myself to release something.",
+  "I've just mentally moved on from PlanetBloxd, Bloxd (the game), and the community in general. The game itself has gone in a development direction which, while I'm sure is profitable for the developers and enjoyable for many players, no longer aligns with my interests and how I hoped it would evolve when I picked it up ~6 years ago.",
 ];
 export default function GoodbyeNoticeModal({ isOpen, onClose, requireReadDelay = false, eventId }: EventModalProps) {
   const [canClose, setCanClose] = useState(!requireReadDelay);
@@ -88,8 +88,8 @@ export default function GoodbyeNoticeModal({ isOpen, onClose, requireReadDelay =
           </div>
           <div className="flex items-center gap-2">
             <EventShareButton
-              eventTitle="A farewell from BloxdForge"
-              eventDescription="After v2.0.0, BloxdForge enters End of Life support. Read the farewell notice."
+              eventTitle="A farewell from PlanetBloxd"
+              eventDescription="After v2.0.0, PlanetBloxd enters End of Life support. Read the farewell notice."
               eventId={eventId}
             />
             <button
@@ -104,7 +104,7 @@ export default function GoodbyeNoticeModal({ isOpen, onClose, requireReadDelay =
         </div>
         <div className="flex-1 p-6 space-y-4 text-sm text-gray-300 overflow-y-auto custom-scrollbar">
           <p>As this is almost certainly the last notice you will receive from me, I would really appreciate it if you could take a moment to read this message.</p>
-          <p>After v2.0.0, BloxdForge will enter <strong className="text-white">End of Life (EoL)</strong> support, effective immediately. This means that there will almost certainly be <strong className="text-white">no more feature updates</strong>, with future updates (if any) focusing only on critical bugs and CVEs.</p>
+          <p>After v2.0.0, PlanetBloxd will enter <strong className="text-white">End of Life (EoL)</strong> support, effective immediately. This means that there will almost certainly be <strong className="text-white">no more feature updates</strong>, with future updates (if any) focusing only on critical bugs and CVEs.</p>
           <p>Why? Well, mainly for a few reasons:</p>
           <ol className="space-y-3 list-decimal list-outside pl-5">
             {REASONS.map((reason) => (
@@ -112,8 +112,8 @@ export default function GoodbyeNoticeModal({ isOpen, onClose, requireReadDelay =
             ))}
           </ol>
           <p>As for the future of the website, it will likely remain online for the next 2-3 years. I do plan on making it open-source (after stripping out any sensitive information), so stay tuned for that.</p>
-          <p><strong className="text-white">Update 9/22/2026:</strong> the Community Edition is now live at <a href="https://github.com/bloxdforge/bloxdforge-ce" target="_blank" rel="noopener noreferrer" className="text-primary hover:text-primary-hover">github.com/bloxdforge/bloxdforge-ce</a>. It is licensed under Apache 2.0, minus hosted data, credentials, and some proprietary code. If you want to self-host it or hack on it, that is your starting point.</p>
-          <p>I&apos;m grateful to everyone who has used or supported BloxdForge over the years. This has been an incredible chapter of my life, but I&apos;m also ready to move on. Goodbye.</p>
+          <p><strong className="text-white">Update 9/22/2026:</strong> the Community Edition is now live at <a href="https://github.com/planetbloxd/planetbloxd-ce" target="_blank" rel="noopener noreferrer" className="text-primary hover:text-primary-hover">github.com/planetbloxd/planetbloxd-ce</a>. It is licensed under Apache 2.0, minus hosted data, credentials, and some proprietary code. If you want to self-host it or hack on it, that is your starting point.</p>
+          <p>I&apos;m grateful to everyone who has used or supported PlanetBloxd over the years. This has been an incredible chapter of my life, but I&apos;m also ready to move on. Goodbye.</p>
           {requireReadDelay && !canClose && (
             <div className="flex items-center gap-2 text-xs text-text-subtle">
               <Clock size={14} />

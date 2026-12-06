@@ -19,8 +19,8 @@ export default function OptimizationGuide() {
   return (
     <div className="space-y-8 text-gray-300">
       <section>
-        <h2 className="text-2xl font-bold text-white mb-4">1. BloxdForge Performance Mode</h2>
-        <p className="mb-4">If you are playing on a Chromebook or an older laptop, the BloxdForge Studio itself can use up system resources. We have built-in settings to minimize this impact.</p>
+        <h2 className="text-2xl font-bold text-white mb-4">1. PlanetBloxd Performance Mode</h2>
+        <p className="mb-4">If you are playing on a Chromebook or an older laptop, the PlanetBloxd Studio itself can use up system resources. We have built-in settings to minimize this impact.</p>
         <div className="grid gap-4">
           <div className="bg-surface p-4 rounded-lg border border-surface-border">
             <strong className="text-white flex items-center gap-2 mb-2">
@@ -80,10 +80,10 @@ export default function OptimizationGuide() {
             <strong>Hardware Acceleration:</strong> Ensure this is ENABLED in your browser settings (chrome://settings/system).
           </li>
           <li>
-            <strong>Close Tabs:</strong> BloxdForge is a heavy application. Close YouTube or other streaming tabs while playing.
+            <strong>Close Tabs:</strong> PlanetBloxd is a heavy application. Close YouTube or other streaming tabs while playing.
           </li>
           <li>
-            <strong>Install the App:</strong> Installing BloxdForge as a PWA (Desktop App) can sometimes offer better performance than running it inside a browser tab with other extensions active.
+            <strong>Install the App:</strong> Installing PlanetBloxd as a PWA (Desktop App) can sometimes offer better performance than running it inside a browser tab with other extensions active.
           </li>
         </ul>
       </section>

@@ -97,7 +97,7 @@ export const useSettingsStore = create<SettingsState>()(
       setEditorFontFamily: (font) => set({ editorFontFamily: font }),
     }),
     {
-      name: 'bloxdforge_settings',
+      name: 'planetbloxd_settings',
     }
   )
 );

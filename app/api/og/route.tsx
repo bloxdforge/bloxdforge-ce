@@ -28,7 +28,7 @@ async function getFontData(): Promise<ArrayBuffer> {
 }
 export async function GET(req: NextRequest) {
   const { searchParams } = new URL(req.url);
-  const title = searchParams.get('title') || 'BloxdForge Workshop';
+  const title = searchParams.get('title') || 'PlanetBloxd Workshop';
   const author = searchParams.get('author') || 'Community';
   const type = searchParams.get('type') || 'Asset';
   const description = searchParams.get('desc') || 'Download this custom asset for Bloxd.io';
@@ -57,7 +57,7 @@ export async function GET(req: NextRequest) {
             right: '-10%',
             width: '600px',
             height: '600px',
-            background: '#ff6b39',
+            background: '#7c5cff',
             opacity: '0.15',
             filter: 'blur(100px)',
             borderRadius: '50%',
@@ -70,7 +70,7 @@ export async function GET(req: NextRequest) {
             left: '-10%',
             width: '500px',
             height: '500px',
-            background: '#1d4ed8',
+            background: '#22d3ee',
             opacity: '0.1',
             filter: 'blur(120px)',
             borderRadius: '50%',
@@ -81,7 +81,7 @@ export async function GET(req: NextRequest) {
             style={{
               width: '40px',
               height: '40px',
-              background: '#ff6b39',
+              background: '#7c5cff',
               borderRadius: '8px',
               display: 'flex',
               alignItems: 'center',
@@ -94,7 +94,7 @@ export async function GET(req: NextRequest) {
               <path d="M2 12L12 17L22 12" stroke="white" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
             </svg>
           </div>
-          <span style={{ fontSize: 32, fontWeight: 700, color: '#fff', letterSpacing: '-0.02em' }}>BloxdForge</span>
+          <span style={{ fontSize: 32, fontWeight: 700, color: '#fff', letterSpacing: '-0.02em' }}>PlanetBloxd</span>
         </div>
         <div style={{ display: 'flex', flexDirection: 'column', gap: '20px', zIndex: 10 }}>
           <div
@@ -109,7 +109,7 @@ export async function GET(req: NextRequest) {
               border: '1px solid rgba(255,255,255,0.1)',
             }}
           >
-            <span style={{ color: '#ff6b39', fontSize: 18, fontWeight: 700, textTransform: 'uppercase', letterSpacing: '0.05em' }}>{type}</span>
+            <span style={{ color: '#7c5cff', fontSize: 18, fontWeight: 700, textTransform: 'uppercase', letterSpacing: '0.05em' }}>{type}</span>
           </div>
           <h1
             style={{
@@ -145,7 +145,7 @@ export async function GET(req: NextRequest) {
             <span style={{ fontSize: 24, color: '#fff', fontWeight: 600 }}>{author}</span>
           </div>
           <div style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
-            <span style={{ fontSize: 20, color: '#737373' }}>Available on bloxdforge.com</span>
+            <span style={{ fontSize: 20, color: '#737373' }}>Available on planetbloxd.com</span>
           </div>
         </div>
       </div>

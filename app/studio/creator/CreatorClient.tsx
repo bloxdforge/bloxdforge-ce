@@ -48,7 +48,7 @@ export default function CreatorClient() {
   } = useCreatorStore();
   const { confirmTextureDeletion, confirmPackDeletion } = useSettingsStore();
   const [tool, setTool] = useState<ToolType>('pencil');
-  const [color, setColor] = useState('#ff6b39');
+  const [color, setColor] = useState('#7c5cff');
   const [brushSize, setBrushSize] = useState(1);
   const [lightenDarkenIntensity, setLightenDarkenIntensity] = useState(5);
   const [fillMode, setFillMode] = useState<'fill' | 'unfill'>('fill');
@@ -96,7 +96,7 @@ export default function CreatorClient() {
     setIsTourOpen(true);
   }, [packs.length, dummyPackId]);
   useEffect(() => {
-    const tourSeen = localStorage.getItem('bloxdforge_studio_tour_seen');
+    const tourSeen = localStorage.getItem('planetbloxd_studio_tour_seen');
     if (!tourSeen) {
       setIsFirstTime(true);
       handleStartTour();
@@ -104,7 +104,7 @@ export default function CreatorClient() {
   }, [handleStartTour]);
   const handleFinishTour = () => {
     setIsTourOpen(false);
-    localStorage.setItem('bloxdforge_studio_tour_seen', 'true');
+    localStorage.setItem('planetbloxd_studio_tour_seen', 'true');
     setIsFirstTime(false);
     if (dummyPackId) {
       deletePack(dummyPackId);

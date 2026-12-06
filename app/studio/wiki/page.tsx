@@ -25,7 +25,7 @@ export default function BlogsAndGuidesPage() {
       <div className="max-w-7xl mx-auto min-h-full flex flex-col space-y-8 pb-20">
         <header>
           <h1 className="text-3xl font-bold text-white mb-2">Blogs &amp; Guides</h1>
-          <p className="text-text-muted">Everything you need to know about Bloxd and BloxdForge.</p>
+          <p className="text-text-muted">Everything you need to know about Bloxd and PlanetBloxd.</p>
         </header>
         <div
           className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 animate-in fade-in duration-300"

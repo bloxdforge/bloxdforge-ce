@@ -20,12 +20,12 @@ export default function CodingGuide() {
     <div className="space-y-8 text-gray-300">
       <section>
         <h2 className="text-2xl font-bold text-white mb-4">1. API Architecture and Constraints</h2>
-        <p className="mb-4">The Bloxd scripting environment enforces a strict <strong>16,000 character limit</strong> per Code Block. This constraint necessitates efficient code composition and strategic optimization. BloxdForge provides tools specifically designed to assist developers in maintaining code within this character budget while preserving functionality.</p>
+        <p className="mb-4">The Bloxd scripting environment enforces a strict <strong>16,000 character limit</strong> per Code Block. This constraint necessitates efficient code composition and strategic optimization. PlanetBloxd provides tools specifically designed to assist developers in maintaining code within this character budget while preserving functionality.</p>
         <p className="text-sm text-text-muted">Scripts execute within a sandboxed JavaScript environment with access to a predefined API object. Direct DOM manipulation, external network requests, and certain JavaScript built-in functions are restricted for security and performance considerations. All game interaction must occur through the documented API methods.</p>
       </section>
       <section>
-        <h2 className="text-2xl font-bold text-white mb-4">2. The BloxdForge Development Environment</h2>
-        <p className="mb-4">Developing scripts within the constrained in-game code editor presents significant usability challenges. BloxdForge provides a comprehensive integrated development environment (IDE) with professional tooling specifically configured for Bloxd script development.</p>
+        <h2 className="text-2xl font-bold text-white mb-4">2. The PlanetBloxd Development Environment</h2>
+        <p className="mb-4">Developing scripts within the constrained in-game code editor presents significant usability challenges. PlanetBloxd provides a comprehensive integrated development environment (IDE) with professional tooling specifically configured for Bloxd script development.</p>
         <div className="space-y-4">
           <div className="bg-surface p-4 rounded-lg border border-surface-border flex gap-4">
             <div className="mt-1 text-text-muted"><Bot size={24} /></div>
@@ -130,14 +130,14 @@ export default function CodingGuide() {
         <p className="mb-4">Maintaining code within the 16,000 character limit requires strategic optimization techniques without sacrificing functionality or readability.</p>
         <ul className="list-disc pl-5 space-y-2 text-sm text-text-muted mb-4">
           <li><strong className="text-white">Variable Name Reduction:</strong> Utilize concise variable names in production code. Replace descriptive names like <code>playerIdentifier</code> with abbreviated forms like <code>pId</code> after development and testing phases.</li>
-          <li><strong className="text-white">Whitespace Minimization:</strong> Remove unnecessary whitespace, line breaks, and indentation. The BloxdForge AI can perform automated minification while preserving code logic.</li>
+          <li><strong className="text-white">Whitespace Minimization:</strong> Remove unnecessary whitespace, line breaks, and indentation. The PlanetBloxd AI can perform automated minification while preserving code logic.</li>
           <li><strong className="text-white">Function Consolidation:</strong> Identify repeated code patterns and consolidate them into reusable functions. This reduces overall character count through elimination of redundancy.</li>
           <li><strong className="text-white">Comment Removal:</strong> Remove comments from production code. Maintain documented versions externally for reference while deploying comment-free versions to the game environment.</li>
         </ul>
         <div className="bg-surface p-4 rounded-lg border border-surface-border flex gap-4">
           <div className="mt-1 text-text-muted"><Bot size={24} /></div>
           <div>
-            <p className="text-sm text-text-muted">The BloxdForge AI assistant maintains training on the current API documentation. Request <strong>&quot;minify and optimize this script&quot;</strong> to receive an automated optimization pass that reduces character count while preserving functionality. The AI identifies optimization opportunities that may not be immediately apparent to human developers.</p>
+            <p className="text-sm text-text-muted">The PlanetBloxd AI assistant maintains training on the current API documentation. Request <strong>&quot;minify and optimize this script&quot;</strong> to receive an automated optimization pass that reduces character count while preserving functionality. The AI identifies optimization opportunities that may not be immediately apparent to human developers.</p>
           </div>
         </div>
       </section>

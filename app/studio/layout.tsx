@@ -40,6 +40,8 @@ import StudioMobileNav from "@/components/studio/StudioMobileNav";
 import imageKitLoader from "@/lib/image-loader";
 import useStudioEvents from "@/components/events/useStudioEvents";
 import { STUDIO_EVENTS } from "@/components/events/studioEvents";
+import { AuthProvider } from "@/components/AuthProvider";
+import AccountButton from "@/components/AccountButton";
 const GitHubIcon = () => (
   <svg role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor">
     <title>GitHub</title>
@@ -57,6 +59,7 @@ export default function StudioLayout({ children }: { children: React.ReactNode }
   } = useStudioEvents(STUDIO_EVENTS);
   const ActiveEventModal = openEvent?.modal ?? null;
   return (
+    <AuthProvider>
     <div className="flex h-screen w-screen bg-[#0a0a0a] overflow-hidden">
       <aside className={clsx(
         "hidden md:flex flex-col flex-shrink-0 bg-background border-r border-surface-border transition-all duration-300",
@@ -67,7 +70,7 @@ export default function StudioLayout({ children }: { children: React.ReactNode }
             <div className="w-8 h-8 relative shrink-0">
               <Image
                 src="/logo.svg"
-                alt="BloxdForge Logo"
+                alt="PlanetBloxd Logo"
                 fill
                 className="object-contain"
                 loader={imageKitLoader}
@@ -75,7 +78,7 @@ export default function StudioLayout({ children }: { children: React.ReactNode }
             </div>
             {isSidebarOpen && (
               <span className="font-bold text-lg tracking-tight text-white">
-                BloxdForge
+                PlanetBloxd
               </span>
             )}
           </Link>
@@ -115,6 +118,7 @@ export default function StudioLayout({ children }: { children: React.ReactNode }
           )}
         </div>
         <div className="p-3 mt-auto">
+            <AccountButton />
             <ExternalIconsPopover isSidebarOpen={isSidebarOpen} />
             <hr className="border-surface-border my-2" />
             <div className="flex items-center justify-center space-x-1">
@@ -148,6 +152,7 @@ export default function StudioLayout({ children }: { children: React.ReactNode }
         />
       )}
     </div>
+    </AuthProvider>
   );
 }
 function NavSection({ title, children, isSidebarOpen }: { title: string, children: React.ReactNode, isSidebarOpen: boolean }) {
@@ -250,7 +255,7 @@ function ExternalIconsPopover({ isSidebarOpen }: { isSidebarOpen: boolean }) {
     };
   }, []);
   const externalLinks = [
-    { href: "https://bloxdforge.canny.io/user-feedback", icon: <MessageCircle size={16} />, label: "Feedback" },
+    { href: "https://planetbloxd.canny.io/user-feedback", icon: <MessageCircle size={16} />, label: "Feedback" },
     { href: "https://khrotu.org", icon: <GitHubIcon />, label: "GitHub Profile" },
   ];
   if (isSidebarOpen) {

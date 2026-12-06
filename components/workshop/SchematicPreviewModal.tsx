@@ -181,7 +181,7 @@ export default function SchematicPreviewModal({ isOpen, onClose, schematic }: Sc
   }, [isOpen, isMobile]);
   useEffect(() => {
     if (isOpen) {
-      const hasSeen = localStorage.getItem('bloxdforge_schematic_beta_seen');
+      const hasSeen = localStorage.getItem('planetbloxd_schematic_beta_seen');
       if (!hasSeen) {
         setShowBetaDisclaimer(true);
       }
@@ -190,7 +190,7 @@ export default function SchematicPreviewModal({ isOpen, onClose, schematic }: Sc
     }
   }, [isOpen]);
   const dismissDisclaimer = () => {
-    localStorage.setItem('bloxdforge_schematic_beta_seen', 'true');
+    localStorage.setItem('planetbloxd_schematic_beta_seen', 'true');
     setShowBetaDisclaimer(false);
   };
   const handleShare = () => {

@@ -20,7 +20,7 @@ export default function TextureGuide() {
     <div className="space-y-8 text-gray-300">
       <section>
         <h2 className="text-2xl font-bold text-white mb-4">1. The Texture Creator</h2>
-        <p className="mb-4">The BloxdForge Texture Creator is a specialized pixel art editor tailored for Bloxd.io. Unlike generic editors (like Paint or Photoshop), it understands the game&apos;s file structure and requirements.</p>
+        <p className="mb-4">The PlanetBloxd Texture Creator is a specialized pixel art editor tailored for Bloxd.io. Unlike generic editors (like Paint or Photoshop), it understands the game&apos;s file structure and requirements.</p>
         <div className="grid grid-cols-1 md:grid-cols-3 gap-4 mb-6">
           <div className="bg-surface p-4 rounded-lg border border-surface-border">
             <div className="text-text-muted mb-2"><FolderInput size={24} /></div>
@@ -72,7 +72,7 @@ export default function TextureGuide() {
               <li>Launch Bloxd.io.</li>
               <li>Go to <strong>Settings</strong> (or press P).</li>
               <li>Navigate to the <strong>Texture Pack</strong> tab.</li>
-              <li>Click the button that says <strong>&quot;Drag and drop a Texture Pack folder here&quot;</strong> and select the ZIP file you downloaded from BloxdForge.</li>
+              <li>Click the button that says <strong>&quot;Drag and drop a Texture Pack folder here&quot;</strong> and select the ZIP file you downloaded from PlanetBloxd.</li>
               <li>The game will apply your custom textures automatically.</li>
             </ol>
             <p className="text-xs text-text-subtle mt-3">You can also choose from several built-in texture packs on this same screen.</p>

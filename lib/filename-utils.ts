@@ -30,7 +30,7 @@ export function sanitizeFileName(name: string): { name: string; wasSanitized: bo
     WINDOWS_RESERVED.test(sanitized) ||
     NON_ASCII.test(sanitized)
   ) {
-    sanitized = "bloxdforge-creation";
+    sanitized = "planetbloxd-creation";
     wasSanitized = true;
   }
   if (!wasSanitized && sanitized !== original) {

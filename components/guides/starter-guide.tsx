@@ -19,8 +19,8 @@ export default function StarterGuide() {
   return (
     <div className="space-y-8 text-gray-300">
       <section>
-        <h2 className="text-2xl font-bold text-white mb-4">1. What is BloxdForge?</h2>
-        <p className="mb-4">BloxdForge is the ultimate utility suite for Bloxd.io. It runs directly in your browser but offers powerful desktop-class tools. You can use it to manage texture packs, write scripts with AI, and play the game with overlay tools.</p>
+        <h2 className="text-2xl font-bold text-white mb-4">1. What is PlanetBloxd?</h2>
+        <p className="mb-4">PlanetBloxd is the ultimate utility suite for Bloxd.io. It runs directly in your browser but offers powerful desktop-class tools. You can use it to manage texture packs, write scripts with AI, and play the game with overlay tools.</p>
         <div className="bg-primary/10 border border-primary/20 p-4 rounded-xl flex items-start gap-4">
           <div className="bg-primary/20 p-2 rounded-lg text-primary shrink-0">
             <Download size={24} />
@@ -28,7 +28,7 @@ export default function StarterGuide() {
           <div>
             <h4 className="font-bold text-white text-sm mb-1">Install as an App</h4>
             <p className="text-xs text-text-muted leading-relaxed">
-              BloxdForge is a <strong>Progressive Web App (PWA)</strong>. If you are on Chrome or Edge, look for the &quot;Install&quot; icon in your address bar (or in the 3-dot menu). This lets you run BloxdForge in its own window, launch it from your desktop, and get better performance.
+              PlanetBloxd is a <strong>Progressive Web App (PWA)</strong>. If you are on Chrome or Edge, look for the &quot;Install&quot; icon in your address bar (or in the 3-dot menu). This lets you run PlanetBloxd in its own window, launch it from your desktop, and get better performance.
             </p>
           </div>
         </div>
@@ -39,7 +39,7 @@ export default function StarterGuide() {
         <h3 className="font-bold text-white mt-4 mb-2">Key Features</h3>
         <ul className="list-disc pl-5 space-y-2 marker:text-primary text-sm">
           <li>
-            <strong>Persistent Windows:</strong> Tools like the <em>Coordinates Manager</em> and <em>Clipboard</em> can be &quot;popped out&quot; into floating windows. BloxdForge remembers exactly where you left them, even if you close the tab.
+            <strong>Persistent Windows:</strong> Tools like the <em>Coordinates Manager</em> and <em>Clipboard</em> can be &quot;popped out&quot; into floating windows. PlanetBloxd remembers exactly where you left them, even if you close the tab.
           </li>
           <li>
             <strong>Session Memory:</strong> Your saved coordinates and clipboard snippets are stored automatically. You won&apos;t lose your base coordinates if you refresh the page.
@@ -51,7 +51,7 @@ export default function StarterGuide() {
       </section>
       <section>
         <h2 className="text-2xl font-bold text-white mb-4">3. Customizing Your Studio</h2>
-        <p className="mb-4">You can tailor the BloxdForge interface to your needs.</p>
+        <p className="mb-4">You can tailor the PlanetBloxd interface to your needs.</p>
         <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
           <div className="bg-surface p-4 rounded-lg border border-surface-border">
             <strong className="text-white flex items-center gap-2 mb-2">

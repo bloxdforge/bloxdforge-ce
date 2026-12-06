@@ -84,7 +84,7 @@ export default function AprilFoolsModal({ isOpen, onClose, requireReadDelay = fa
           <div className="flex items-center gap-2">
             <EventShareButton
               eventTitle="April Fools 2026"
-              eventDescription="Check out the April Fools 2026 message from the BloxdForge team!"
+              eventDescription="Check out the April Fools 2026 message from the PlanetBloxd team!"
               eventId={eventId}
             />
             <button
@@ -106,7 +106,7 @@ export default function AprilFoolsModal({ isOpen, onClose, requireReadDelay = fa
               {`But I'm in the middle of some things IRL and I just don't have the mental capacity to make it. So if you could just like squint your eyes, and then maybe squint a bit more, and then close them, and imagine I did a very cool April Fools prank, that would be very nice :>`}
             </p>
             <p className="text-white leading-relaxed">
-              Jokes aside, expect updates to be much slower for the next 2-3 months as I sort things out. I really appreciate every one of you that has used BloxdForge, especially those who have provided me with feedback, and I hope you have a great rest of your day.
+              Jokes aside, expect updates to be much slower for the next 2-3 months as I sort things out. I really appreciate every one of you that has used PlanetBloxd, especially those who have provided me with feedback, and I hope you have a great rest of your day.
             </p>
             <p className="text-white font-semibold text-right">
               -- Much love, khrotu

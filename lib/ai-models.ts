@@ -40,8 +40,8 @@ export interface CustomAiModel {
   tps?: number | null;
   intelligence?: number | null;
 }
-export const CUSTOM_MODELS_KEY = "bloxdforge_custom_models";
-export const CUSTOM_MODELS_EVENT = "bloxdforge:custom-models-changed";
+export const CUSTOM_MODELS_KEY = "planetbloxd_custom_models";
+export const CUSTOM_MODELS_EVENT = "planetbloxd:custom-models-changed";
 const CUSTOM_ID_RE = /^[a-z0-9][a-z0-9._-]*\/[a-z0-9][a-z0-9._-]*(?::[a-z0-9._-]+)?$/i;
 export function isValidOpenRouterModelId(id: string): boolean {
   return CUSTOM_ID_RE.test(id.trim());

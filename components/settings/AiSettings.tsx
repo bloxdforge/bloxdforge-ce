@@ -29,8 +29,8 @@ import {
   formatTps,
   isBatchModelId,
 } from '@/lib/openrouter-catalog';
-const MAX_RECURSION_KEY = 'bloxdforge_ai_max_recursion_depth';
-const MAX_REPEATED_TOOLS_KEY = 'bloxdforge_ai_max_repeated_tool_calls';
+const MAX_RECURSION_KEY = 'planetbloxd_ai_max_recursion_depth';
+const MAX_REPEATED_TOOLS_KEY = 'planetbloxd_ai_max_repeated_tool_calls';
 const BROWSER_PAGE_SIZE = 60;
 const parseSetting = (value: string | null, fallback: number) => {
   const parsed = Number.parseInt(value || '', 10);
@@ -350,24 +350,24 @@ export default function AiSettings() {
   const [maxRecursionDepth, setMaxRecursionDepth] = useState(5);
   const [maxRepeatedToolCalls, setMaxRepeatedToolCalls] = useState(3);
   useEffect(() => {
-    const savedKey = localStorage.getItem("bloxdforge_nvidia_key");
+    const savedKey = localStorage.getItem("planetbloxd_nvidia_key");
     if (savedKey) setApiKey(savedKey);
     setMaxRecursionDepth(parseSetting(localStorage.getItem(MAX_RECURSION_KEY), 5));
     setMaxRepeatedToolCalls(parseSetting(localStorage.getItem(MAX_REPEATED_TOOLS_KEY), 3));
   }, []);
   const saveApiKey = () => {
-    localStorage.setItem("bloxdforge_nvidia_key", apiKey);
+    localStorage.setItem("planetbloxd_nvidia_key", apiKey);
     try {
-      window.dispatchEvent(new StorageEvent('storage', { key: 'bloxdforge_nvidia_key' }));
+      window.dispatchEvent(new StorageEvent('storage', { key: 'planetbloxd_nvidia_key' }));
     } catch {
     }
     toast.success("API Key saved securely.");
   };
   const clearApiKey = () => {
-    localStorage.removeItem("bloxdforge_nvidia_key");
+    localStorage.removeItem("planetbloxd_nvidia_key");
     setApiKey('');
     try {
-      window.dispatchEvent(new StorageEvent('storage', { key: 'bloxdforge_nvidia_key' }));
+      window.dispatchEvent(new StorageEvent('storage', { key: 'planetbloxd_nvidia_key' }));
     } catch {
     }
     toast.success("API Key removed.");

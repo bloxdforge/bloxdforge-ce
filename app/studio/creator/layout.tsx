@@ -17,7 +17,7 @@
 import type { Metadata } from 'next';
 export const metadata: Metadata = {
   title: 'Design & Share Bloxd.io Assets - Free Creator Tool',
-  description: 'Use the BloxdForge Asset Creator to design and share your custom creations for Bloxd.io. The best free creator tool for the community.',
+  description: 'Use the PlanetBloxd Asset Creator to design and share your custom creations for Bloxd.io. The best free creator tool for the community.',
 };
 export default function CreatorLayout({ children }: { children: React.ReactNode }) {
   return children;
