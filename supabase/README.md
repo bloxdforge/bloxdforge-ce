@@ -33,7 +33,7 @@ The statement is idempotent (`IF NOT EXISTS` / `ON CONFLICT DO NOTHING`), so re-
 | Table             | Purpose                                                       |
 | ----------------- | ------------------------------------------------------------- |
 | `profiles`        | 1:1 with `auth.users`; username, display name, avatar, bio.   |
-| `assets`          | Community uploads: `pack`, `script`, `model`, `world`.        |
+| `assets`          | Community uploads: `pack`, `script`, `model`, `world`, `shader`. |
 | `asset_likes`     | Which users liked which assets.                                |
 | `asset_comments`  | Comments on assets.                                           |
 | `follows`         | User-to-user follows.                                         |

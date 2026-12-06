@@ -69,7 +69,7 @@ export async function POST(req: Request) {
     tags?: string[];
   };
 
-  if (!type || !['pack', 'script', 'model', 'world'].includes(type) || !title) {
+  if (!type || !['pack', 'script', 'model', 'world', 'shader'].includes(type) || !title) {
     return NextResponse.json(
       { error: 'Valid "type" (pack|script|model|world) and "title" are required.' },
       { status: 400 }

@@ -34,6 +34,7 @@ import {
   MessageCircle,
   GraduationCap,
   FileText,
+  Sparkles,
 } from "lucide-react";
 import { clsx } from "clsx";
 import StudioMobileNav from "@/components/studio/StudioMobileNav";
@@ -99,6 +100,9 @@ export default function StudioLayout({ children }: { children: React.ReactNode }
             <NavItem href="/studio/wiki" icon={<GraduationCap size={18} />} label="Blogs & Guides" isSidebarOpen={isSidebarOpen} excludePaths={['/studio/wiki/game-wiki', '/studio/wiki/api-docs']} />
             <NavItem href="/studio/wiki/game-wiki" icon={<BookOpen size={18} />} label="Game Wiki" isSidebarOpen={isSidebarOpen} />
             <NavItem href="/studio/wiki/api-docs" icon={<FileText size={18} />} label="API Docs" isSidebarOpen={isSidebarOpen} />
+          </NavSection>
+          <NavSection title="Community" isSidebarOpen={isSidebarOpen}>
+            <NavItem href="/studio/shader-packs" icon={<Sparkles size={18} />} label="Shader Packs" isSidebarOpen={isSidebarOpen} />
           </NavSection>
           {activeEvents.length > 0 && (
             <>

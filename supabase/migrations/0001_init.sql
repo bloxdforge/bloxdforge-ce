@@ -31,7 +31,7 @@ create policy "Users can update their own profile"
 create table if not exists public.assets (
   id            uuid primary key default gen_random_uuid(),
   owner_id      uuid references auth.users (id) on delete set null,
-  type          text not null check (type in ('pack', 'script', 'model', 'world')),
+  type          text not null check (type in ('pack', 'script', 'model', 'world', 'shader')),
   title         text not null,
   description   text,
   slug          text unique,

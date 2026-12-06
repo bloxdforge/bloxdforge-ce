@@ -1,28 +1,47 @@
 <svg width="512" height="512" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg">
   <defs>
-    <radialGradient id="pbBg" cx="50%" cy="36%" r="78%">
+    <radialGradient id="pbBg" cx="42%" cy="36%" r="82%">
       <stop offset="0%" stop-color="#2a1f5e"/>
-      <stop offset="55%" stop-color="#15102e"/>
-      <stop offset="100%" stop-color="#0a0a0a"/>
+      <stop offset="55%" stop-color="#140f33"/>
+      <stop offset="100%" stop-color="#08060f"/>
     </radialGradient>
-    <linearGradient id="pbPlanet" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#9b7cff"/>
-      <stop offset="55%" stop-color="#7c5cff"/>
-      <stop offset="100%" stop-color="#5a3df0"/>
-    </linearGradient>
-    <linearGradient id="pbRing" x1="0%" y1="0%" x2="100%" y2="0%">
+    <radialGradient id="pbPlanet" cx="38%" cy="32%" r="78%">
+      <stop offset="0%" stop-color="#cbbcff"/>
+      <stop offset="32%" stop-color="#9b7cff"/>
+      <stop offset="72%" stop-color="#6a3df0"/>
+      <stop offset="100%" stop-color="#3a1c97"/>
+    </radialGradient>
+    <linearGradient id="pbRing" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0%" stop-color="#22d3ee"/>
       <stop offset="100%" stop-color="#7c5cff"/>
     </linearGradient>
+    <clipPath id="pbFront">
+      <rect x="0" y="266" width="512" height="260"/>
+    </clipPath>
   </defs>
+
   <rect width="512" height="512" rx="116" fill="url(#pbBg)"/>
+
+  <!-- stars -->
+  <circle cx="92" cy="118" r="4" fill="#ffffff" fill-opacity="0.85"/>
+  <circle cx="424" cy="138" r="5" fill="#ffffff" fill-opacity="0.65"/>
+  <circle cx="408" cy="396" r="3" fill="#ffffff" fill-opacity="0.5"/>
+  <circle cx="112" cy="392" r="3" fill="#ffffff" fill-opacity="0.55"/>
+
+  <!-- ring (behind planet) -->
   <g transform="rotate(-22 256 256)">
-    <ellipse cx="256" cy="256" rx="176" ry="58" fill="none" stroke="url(#pbRing)" stroke-width="14" stroke-opacity="0.95"/>
+    <ellipse cx="256" cy="256" rx="198" ry="62" fill="none" stroke="url(#pbRing)" stroke-width="18" stroke-opacity="0.9"/>
   </g>
-  <circle cx="256" cy="256" r="98" fill="url(#pbPlanet)"/>
-  <circle cx="224" cy="224" r="36" fill="#ffffff" fill-opacity="0.18"/>
-  <circle cx="124" cy="120" r="5" fill="#ffffff" fill-opacity="0.85"/>
-  <circle cx="402" cy="146" r="4" fill="#ffffff" fill-opacity="0.6"/>
-  <circle cx="384" cy="384" r="6" fill="#ffffff" fill-opacity="0.7"/>
-  <circle cx="140" cy="388" r="3" fill="#ffffff" fill-opacity="0.5"/>
+
+  <!-- planet globe -->
+  <circle cx="256" cy="256" r="122" fill="url(#pbPlanet)"/>
+  <!-- soft continents / shading -->
+  <ellipse cx="212" cy="212" rx="48" ry="30" fill="#ffffff" fill-opacity="0.14"/>
+  <ellipse cx="304" cy="304" rx="36" ry="22" fill="#160a52" fill-opacity="0.28"/>
+  <ellipse cx="288" cy="206" rx="20" ry="13" fill="#160a52" fill-opacity="0.18"/>
+
+  <!-- ring (front, crossing the globe) -->
+  <g transform="rotate(-22 256 256)" clip-path="url(#pbFront)">
+    <ellipse cx="256" cy="256" rx="198" ry="62" fill="none" stroke="url(#pbRing)" stroke-width="18"/>
+  </g>
 </svg>
