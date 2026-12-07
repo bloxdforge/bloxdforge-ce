@@ -1,5 +1,5 @@
 /* TEAM */
-Project: BloxdForge
+Project: PlanetBloxd
 
 /* THANKS */
 Vercel: For hosting and the Next.js framework

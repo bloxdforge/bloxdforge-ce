@@ -394,7 +394,7 @@ export const useRecommendationStore = create<RecommendationState>()(
       },
     }),
     {
-      name: 'bloxdforge_recommendations',
+      name: 'planetbloxd_recommendations',
       storage: createJSONStorage(() => ({
         getItem: async (name: string): Promise<string | null> => {
           try {

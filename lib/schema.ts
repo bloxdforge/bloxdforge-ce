@@ -236,17 +236,17 @@ export const FAQ_SCHEMAS: Record<string, object> = {
     "@type": "FAQPage",
     "mainEntity": [{
       "@type": "Question",
-      "name": "What is BloxdForge?",
+      "name": "What is PlanetBloxd?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "BloxdForge is an all-in-one utility and resource website for the game Bloxd.io. It provides a suite of tools that allow players to create texture packs, download community-made assets from the Workshop, and write and debug game scripts with an AI assistant."
+        "text": "PlanetBloxd is an all-in-one utility and resource website for the game Bloxd.io. It provides a suite of tools that allow players to create texture packs, download community-made assets from the Workshop, and write and debug game scripts with an AI assistant."
       }
     },{
       "@type": "Question",
-      "name": "How do I save coordinates in Bloxd.io using BloxdForge?",
+      "name": "How do I save coordinates in Bloxd.io using PlanetBloxd?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "You can save coordinates by launching the game through the BloxdForge 'Launcher' page. This will open the game with an integrated sidebar that includes a 'Coordinates Manager' tool, allowing you to save, name, and manage important in-game locations."
+        "text": "You can save coordinates by launching the game through the PlanetBloxd 'Launcher' page. This will open the game with an integrated sidebar that includes a 'Coordinates Manager' tool, allowing you to save, name, and manage important in-game locations."
       }
     }]
   },
@@ -277,7 +277,7 @@ export const FAQ_SCHEMAS: Record<string, object> = {
       "name": "How do you make a texture pack for Bloxd.io?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "You can make a texture pack by using the BloxdForge 'Texture Creator' tool. This tool allows you to upload existing images or create new blank textures, edit them with pixel-art tools, and then download them. It is important to follow the correct file naming conventions."
+        "text": "You can make a texture pack by using the PlanetBloxd 'Texture Creator' tool. This tool allows you to upload existing images or create new blank textures, edit them with pixel-art tools, and then download them. It is important to follow the correct file naming conventions."
       }
     },{
       "@type": "Question",
@@ -294,8 +294,8 @@ export const HOWTO_SCHEMAS: Record<string, object> = {
     "@context": "https://schema.org",
     "@type": "HowTo",
     "name": "How to Make a Bloxd.io Texture Pack",
-    "description": "Step-by-step guide to create custom texture packs for Bloxd.io using BloxdForge's texture creator.",
-    "image": "https://www.bloxdforge.com/og-image.png",
+    "description": "Step-by-step guide to create custom texture packs for Bloxd.io using PlanetBloxd's texture creator.",
+    "image": "https://planet-bloxd.vercel.app/og-image.png",
     "totalTime": "PT30M",
     "estimatedCost": {
       "@type": "MonetaryAmount",
@@ -304,14 +304,14 @@ export const HOWTO_SCHEMAS: Record<string, object> = {
     },
     "tool": [{
       "@type": "HowToTool",
-      "name": "BloxdForge Texture Creator"
+      "name": "PlanetBloxd Texture Creator"
     }],
     "step": [
       {
         "@type": "HowToStep",
         "position": 1,
         "name": "Open the Texture Creator",
-        "text": "Navigate to the BloxdForge Studio and click on the Texture Creator tool."
+        "text": "Navigate to the PlanetBloxd Studio and click on the Texture Creator tool."
       },
       {
         "@type": "HowToStep",
@@ -343,8 +343,8 @@ export const HOWTO_SCHEMAS: Record<string, object> = {
     "@context": "https://schema.org",
     "@type": "HowTo",
     "name": "How to Write Scripts in Bloxd.io",
-    "description": "Learn to write JavaScript scripts using Code Blocks in Bloxd.io with the BloxdForge AI assistant.",
-    "image": "https://www.bloxdforge.com/og-image.png",
+    "description": "Learn to write JavaScript scripts using Code Blocks in Bloxd.io with the PlanetBloxd AI assistant.",
+    "image": "https://planet-bloxd.vercel.app/og-image.png",
     "totalTime": "PT1H",
     "step": [
       {
@@ -363,7 +363,7 @@ export const HOWTO_SCHEMAS: Record<string, object> = {
         "@type": "HowToStep",
         "position": 3,
         "name": "Open the Code Editor",
-        "text": "Right-click the Code Block to open the in-game editor, or use BloxdForge's World Tools for a better editing experience."
+        "text": "Right-click the Code Block to open the in-game editor, or use PlanetBloxd's World Tools for a better editing experience."
       },
       {
         "@type": "HowToStep",
@@ -384,7 +384,7 @@ export const HOWTO_SCHEMAS: Record<string, object> = {
     "@type": "HowTo",
     "name": "How to Boost FPS in Bloxd.io",
     "description": "Optimize Bloxd.io performance and reduce lag with these FPS boost tips.",
-    "image": "https://www.bloxdforge.com/og-image.png",
+    "image": "https://planet-bloxd.vercel.app/og-image.png",
     "totalTime": "PT15M",
     "step": [
       {
@@ -409,7 +409,7 @@ export const HOWTO_SCHEMAS: Record<string, object> = {
         "@type": "HowToStep",
         "position": 4,
         "name": "Use an FPS Boost Texture Pack",
-        "text": "Download an FPS boost texture pack from the BloxdForge Workshop to reduce visual complexity."
+        "text": "Download an FPS boost texture pack from the PlanetBloxd Workshop to reduce visual complexity."
       },
       {
         "@type": "HowToStep",
@@ -424,7 +424,7 @@ export const HOWTO_SCHEMAS: Record<string, object> = {
     "@type": "HowTo",
     "name": "How to Create 3D Models for Bloxd.io",
     "description": "Create custom 3D GLB models for Bloxd.io using Blockbench.",
-    "image": "https://www.bloxdforge.com/og-image.png",
+    "image": "https://planet-bloxd.vercel.app/og-image.png",
     "totalTime": "PT1H30M",
     "tool": [{
       "@type": "HowToTool",
@@ -468,14 +468,14 @@ export const HOWTO_SCHEMAS: Record<string, object> = {
     "@type": "HowTo",
     "name": "How to Play Bloxd.io - Getting Started",
     "description": "Complete beginner's guide to playing Bloxd.io, learning controls, and basic gameplay.",
-    "image": "https://www.bloxdforge.com/og-image.png",
+    "image": "https://planet-bloxd.vercel.app/og-image.png",
     "totalTime": "PT20M",
     "step": [
       {
         "@type": "HowToStep",
         "position": 1,
         "name": "Go to Bloxd.io",
-        "text": "Open your web browser and navigate to bloxd.io or use the BloxdForge launcher."
+        "text": "Open your web browser and navigate to bloxd.io or use the PlanetBloxd launcher."
       },
       {
         "@type": "HowToStep",
@@ -498,8 +498,8 @@ export const HOWTO_SCHEMAS: Record<string, object> = {
       {
         "@type": "HowToStep",
         "position": 5,
-        "name": "Explore BloxdForge Tools",
-        "text": "Visit BloxdForge to access texture creators, workshops, script editors, and advanced tools."
+        "name": "Explore PlanetBloxd Tools",
+        "text": "Visit PlanetBloxd to access texture creators, workshops, script editors, and advanced tools."
       }
     ]
   }

@@ -36,7 +36,7 @@ export default function SanitizationModal({ onClose }: { onClose: () => void }) 
             To ensure compatibility with your operating system, we have automatically renamed this file.
           </p>
           <p className="text-sm text-text-subtle text-center bg-background p-3 rounded-lg border border-surface-border">
-            Names containing non-English characters, reserved system names (like NUL or CON), or dots only are replaced with <span className="text-primary font-mono">bloxdforge-creation</span>.
+            Names containing non-English characters, reserved system names (like NUL or CON), or dots only are replaced with <span className="text-primary font-mono">planetbloxd-creation</span>.
           </p>
           <button 
             onClick={onClose} 

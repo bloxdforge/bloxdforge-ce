@@ -146,11 +146,11 @@ export const useRemixStore = create<RemixState>((set, get) => ({
     }
     const customCssContent = COMPILE_REMIX_CSS(activeModules);
     if (customCssContent.trim()) {
-      cssFolder!.file('bloxdforge_remix_styles.css', customCssContent.trim());
+      cssFolder!.file('planetbloxd_remix_styles.css', customCssContent.trim());
     }
     const credits = [
       `Remix Pack: ${filename}`,
-      `Generated with BloxdForge Remix Studio (https://www.bloxdforge.com)`,
+      `Generated with PlanetBloxd Remix Studio (https://planet-bloxd.vercel.app)`,
       `Date: ${new Date().toLocaleDateString()}`,
       ``,
       `--- Credits ---`,
@@ -161,8 +161,8 @@ export const useRemixStore = create<RemixState>((set, get) => ({
     ].join('\r\n');
     zip.file('credits.txt', credits);
     const description = [
-      `A custom remix pack created with BloxdForge.`,
-      `Made with BloxdForge - https://www.bloxdforge.com`,
+      `A custom remix pack created with PlanetBloxd.`,
+      `Made with PlanetBloxd - https://planet-bloxd.vercel.app`,
       ``,
       `Includes assets from: ${Array.from(authors).join(', ')}`
     ].join('\r\n');

@@ -1,4 +1,5 @@
 import { NextRequest, NextResponse } from 'next/server';
+import { updateSession } from '@/lib/supabase/middleware';
 const RATE_LIMIT_WINDOW_MS = 60 * 1000;
 const RATE_LIMIT_MAX_REQUESTS: Record<string, number> = {
   '/api/ai': 20,
@@ -51,10 +52,16 @@ function validateCSRF(req: NextRequest): boolean {
     return false;
   }
 }
-export function middleware(req: NextRequest) {
+export async function middleware(req: NextRequest) {
+  // Refresh the PlanetBloxd Supabase auth session. Returns a response carrying
+  // any refreshed auth cookies; falls back to a plain pass-through when Supabase
+  // is not configured.
+  const supabaseResponse = await updateSession(req);
+  let response = supabaseResponse ?? NextResponse.next({ request: req });
+
   const pathname = req.nextUrl.pathname;
   if (!pathname.startsWith('/api/')) {
-    return NextResponse.next();
+    return response;
   }
   if (pathname.startsWith('/api/data/')) {
     const referer = req.headers.get('referer');
@@ -65,39 +72,58 @@ export function middleware(req: NextRequest) {
       const validOrigin = origin ? origin.includes(host) : false;
       const validReferer = referer ? referer.includes(host) : false;
       if (!validOrigin && !validReferer) {
-        return NextResponse.json({ error: 'Unauthorized Access' }, { status: 403 });
+        return withAuthCookies(
+          response,
+          NextResponse.json({ error: 'Unauthorized Access' }, { status: 403 })
+        );
       }
     }
   }
   const clientIdentifier = getClientIdentifier(req);
   const rateLimitResult = checkRateLimit(clientIdentifier, pathname);
   if (!rateLimitResult.allowed) {
-    return NextResponse.json(
-      { error: 'Too many requests. Please try again later.' },
-      { 
-        status: 429,
-        headers: {
-          'X-RateLimit-Limit': String(RATE_LIMIT_MAX_REQUESTS[pathname] ?? RATE_LIMIT_MAX_REQUESTS['default']),
-          'X-RateLimit-Remaining': '0',
-          'X-RateLimit-Reset': String(Math.floor(rateLimitResult.resetTime / 1000)),
-          'Retry-After': String(Math.ceil((rateLimitResult.resetTime - Date.now()) / 1000)),
+    return withAuthCookies(
+      response,
+      NextResponse.json(
+        { error: 'Too many requests. Please try again later.' },
+        { 
+          status: 429,
+          headers: {
+            'X-RateLimit-Limit': String(RATE_LIMIT_MAX_REQUESTS[pathname] ?? RATE_LIMIT_MAX_REQUESTS['default']),
+            'X-RateLimit-Remaining': '0',
+            'X-RateLimit-Reset': String(Math.floor(rateLimitResult.resetTime / 1000)),
+            'Retry-After': String(Math.ceil((rateLimitResult.resetTime - Date.now()) / 1000)),
+          }
         }
-      }
+      )
     );
   }
   if (CSRF_PROTECTED_METHODS.includes(req.method) && !CSRF_EXEMPT_PATHS.has(pathname)) {
     if (!validateCSRF(req)) {
-      return NextResponse.json(
-        { error: 'CSRF validation failed. Request blocked.' },
-        { status: 403 }
+      return withAuthCookies(
+        response,
+        NextResponse.json(
+          { error: 'CSRF validation failed. Request blocked.' },
+          { status: 403 }
+        )
       );
     }
   }
-  const response = NextResponse.next();
   response.headers.set('X-RateLimit-Limit', String(RATE_LIMIT_MAX_REQUESTS[pathname] ?? RATE_LIMIT_MAX_REQUESTS['default']));
   response.headers.set('X-RateLimit-Remaining', String(rateLimitResult.remaining));
   response.headers.set('X-RateLimit-Reset', String(Math.floor(rateLimitResult.resetTime / 1000)));
   return response;
+}
+
+/**
+ * Copies any refreshed Supabase auth cookies from `source` onto `target` so auth
+ * sessions survive even when the request is rejected by rate-limit / CSRF checks.
+ */
+function withAuthCookies(source: NextResponse, target: NextResponse): NextResponse {
+  for (const cookie of source.cookies.getAll()) {
+    target.cookies.set(cookie);
+  }
+  return target;
 }
 export const config = {
   matcher: ['/', '/api/:path*'],

@@ -25,10 +25,10 @@ export const viewport: Viewport = {
   initialScale: 1,
 };
 export const metadata: Metadata = {
-  metadataBase: new URL('https://www.bloxdforge.com'),
+  metadataBase: new URL('https://planet-bloxd.vercel.app'),
   title: {
-    template: '%s | BloxdForge',
-    default: 'BloxdForge: #1 Bloxd.io Texture Packs, Scripts & World Tools',
+    template: '%s | PlanetBloxd',
+    default: 'PlanetBloxd: #1 Bloxd.io Texture Packs, Scripts & World Tools',
   },
   description: "Create custom texture packs, write scripts with AI assistance, and download community mods for Bloxd.io. Free browser-based tools for builders, modders, and players. FPS boost, world edit, and more.",
   keywords: [
@@ -55,11 +55,11 @@ export const metadata: Metadata = {
     "world edit commands",
     "texture studio",
     "bloxd forge",
-    "bloxdforge"
+    "planetbloxd"
   ],
   authors: [{ name: 'KHROTU', url: 'https://khrotu.org' }],
   creator: 'KHROTU',
-  publisher: 'BloxdForge',
+  publisher: 'PlanetBloxd',
   robots: {
     index: true,
     follow: true,
@@ -76,31 +76,31 @@ export const metadata: Metadata = {
   },
   manifest: '/manifest.json',
   openGraph: {
-    title: "BloxdForge - The Ultimate Bloxd.io Utility Suite",
+    title: "PlanetBloxd - The Ultimate Bloxd.io Utility Suite",
     description: "Create texture packs, write scripts with AI, and download community mods for Bloxd.io. Free browser-based tools trusted by thousands of players.",
-    url: 'https://www.bloxdforge.com',
-    siteName: "BloxdForge",
+    url: 'https://planet-bloxd.vercel.app',
+    siteName: "PlanetBloxd",
     locale: "en_US",
     type: "website",
     images: [{
-      url: 'https://www.bloxdforge.com/opengraph-image.png',
+      url: 'https://planet-bloxd.vercel.app/opengraph-image.png',
       width: 1200,
       height: 630,
-      alt: 'BloxdForge - The Ultimate Bloxd.io Utility Suite',
+      alt: 'PlanetBloxd - The Ultimate Bloxd.io Utility Suite',
     }],
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'BloxdForge - Free Bloxd.io Tools & Community Mods',
+    title: 'PlanetBloxd - Free Bloxd.io Tools & Community Mods',
     description: 'Create custom texture packs, write scripts with AI, and explore community mods. The #1 platform for Bloxd.io players.',
-    creator: '@khrotubutms',
-    site: '@khrotubutms',
-    images: ['https://www.bloxdforge.com/opengraph-image.png'],
+    creator: '@planetbloxd',
+    site: '@planetbloxd',
+    images: ['https://planet-bloxd.vercel.app/opengraph-image.png'],
   },
   appleWebApp: {
     capable: true,
     statusBarStyle: 'black-translucent',
-    title: "BloxdForge",
+    title: "PlanetBloxd",
     startupImage: '/logo.svg',
   },
   formatDetection: {
@@ -112,32 +112,32 @@ export const metadata: Metadata = {
 const websiteSchema = {
   "@context": "https://schema.org",
   "@type": "WebSite",
-  "name": "BloxdForge",
-  "alternateName": "Bloxd Forge",
-  "url": "https://www.bloxdforge.com/",
+  "name": "PlanetBloxd",
+  "alternateName": "PlanetBloxd",
+  "url": "https://planet-bloxd.vercel.app/",
   "description": "The ultimate utility suite for Bloxd.io - Create texture packs, write scripts, and download community mods.",
   "inLanguage": "en-US",
   "publisher": {
     "@type": "Organization",
-    "name": "BloxdForge",
-    "url": "https://www.bloxdforge.com",
+    "name": "PlanetBloxd",
+    "url": "https://planet-bloxd.vercel.app",
     "logo": {
       "@type": "ImageObject",
-      "url": "https://www.bloxdforge.com/logo.svg",
+      "url": "https://planet-bloxd.vercel.app/logo.svg",
       "width": 500,
       "height": 500
     },
     "sameAs": [
-      "https://khrotu.org",
-      "https://github.com/KHROTU",
-      "https://twitter.com/khrotubutms"
+      "https://planet-bloxd.vercel.app",
+      "https://github.com/planetbloxd",
+      "https://twitter.com/planetbloxd"
     ]
   },
   "potentialAction": {
     "@type": "SearchAction",
     "target": {
       "@type": "EntryPoint",
-      "urlTemplate": "https://www.bloxdforge.com/studio/workshop?q={search_term_string}"
+      "urlTemplate": "https://planet-bloxd.vercel.app/studio/workshop?q={search_term_string}"
     },
     "query-input": "required name=search_term_string"
   }
@@ -145,9 +145,9 @@ const websiteSchema = {
 const softwareAppSchema = {
   "@context": "https://schema.org",
   "@type": "WebApplication",
-  "name": "BloxdForge",
+  "name": "PlanetBloxd",
   "description": "Browser-based utility suite for Bloxd.io with texture editor, script writer, and community workshop.",
-  "url": "https://www.bloxdforge.com",
+  "url": "https://planet-bloxd.vercel.app",
   "applicationCategory": "GameApplication",
   "operatingSystem": "Any (Web Browser)",
   "browserRequirements": "Requires JavaScript. Requires HTML5.",
@@ -180,31 +180,31 @@ const breadcrumbSchema = {
       "@type": "ListItem",
       "position": 1,
       "name": "Home",
-      "item": "https://www.bloxdforge.com/"
+      "item": "https://planet-bloxd.vercel.app/"
     },
     {
       "@type": "ListItem",
       "position": 2,
       "name": "Studio",
-      "item": "https://www.bloxdforge.com/studio"
+      "item": "https://planet-bloxd.vercel.app/studio"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Workshop",
-      "item": "https://www.bloxdforge.com/studio/workshop"
+      "item": "https://planet-bloxd.vercel.app/studio/workshop"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Creator",
-      "item": "https://www.bloxdforge.com/studio/creator"
+      "item": "https://planet-bloxd.vercel.app/studio/creator"
     },
     {
       "@type": "ListItem",
       "position": 5,
       "name": "Resources",
-      "item": "https://www.bloxdforge.com/studio/wiki"
+      "item": "https://planet-bloxd.vercel.app/studio/wiki"
     }
   ]
 };
@@ -232,8 +232,8 @@ export default function RootLayout({
         <link rel="icon" href="/logo.svg" type="image/svg+xml" sizes="any" />
         <link rel="icon" href="/logo.svg" type="image/svg+xml" />
         <link rel="apple-touch-icon" href="/logo.svg" />
-        <link rel="canonical" href="https://www.bloxdforge.com/" />
-        <meta name="theme-color" content="#ff6b39" />
+        <link rel="canonical" href="https://planet-bloxd.vercel.app/" />
+        <meta name="theme-color" content="#7c5cff" />
         <meta name="msapplication-TileColor" content="#0a0a0a" />
         <meta name="msapplication-config" content="/browserconfig.xml" />
       </head>

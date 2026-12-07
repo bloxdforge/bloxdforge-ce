@@ -29,7 +29,7 @@ interface DocFile {
   name: string;
   url: string;
 }
-const CACHE_KEY = "bloxdforge_docs_cache";
+const CACHE_KEY = "planetbloxd_docs_cache";
 const CACHE_DURATION = 86400000;
 function slugify(text: string): string {
   return text.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/(^-|-$)/g, "");

@@ -91,7 +91,7 @@ export default function CommunitySettings() {
       </div>
       <div className="bg-background border border-surface-border rounded-2xl p-6 text-center">
         <p className="text-sm text-text-subtle">
-          BloxdForge {CHANGELOG[0].version} • Built for Bloxd.io
+          PlanetBloxd {CHANGELOG[0].version} • Built for Bloxd.io
         </p>
       </div>
     </div>

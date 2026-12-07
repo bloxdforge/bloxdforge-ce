@@ -141,7 +141,7 @@ export const useCreatorStore = create<CreatorState>((set, get) => ({
   closePack: () => set({ currentPackId: null, currentPackName: null, files: [], edits: {}, selectedFile: null, saveStatus: 'unmodified', lastSaved: null }),
   loadPacksList: () => {
     try {
-      const stored = localStorage.getItem('bloxdforge_packs_list');
+      const stored = localStorage.getItem('planetbloxd_packs_list');
       if (stored) {
         set({ packs: JSON.parse(stored) });
       }
@@ -155,7 +155,7 @@ export const useCreatorStore = create<CreatorState>((set, get) => ({
     const id = crypto.randomUUID();
     const newPack: PackSummary = { id, name, lastModified: now };
     const updatedPacks = [...get().packs, newPack];
-    localStorage.setItem('bloxdforge_packs_list', JSON.stringify(updatedPacks));
+    localStorage.setItem('planetbloxd_packs_list', JSON.stringify(updatedPacks));
     set({ 
       packs: updatedPacks, 
       currentPackId: id, 
@@ -205,7 +205,7 @@ export const useCreatorStore = create<CreatorState>((set, get) => ({
   },
   deletePack: async (id) => {
     const updatedPacks = get().packs.filter(p => p.id !== id);
-    localStorage.setItem('bloxdforge_packs_list', JSON.stringify(updatedPacks));
+    localStorage.setItem('planetbloxd_packs_list', JSON.stringify(updatedPacks));
     await idb.del(id);
     if (get().currentPackId === id) {
       get().closePack();
@@ -222,7 +222,7 @@ export const useCreatorStore = create<CreatorState>((set, get) => ({
     const updatedPacks = packs.map(p => 
       p.id === id ? { ...p, name: newName, lastModified: Date.now() } : p
     );
-    localStorage.setItem('bloxdforge_packs_list', JSON.stringify(updatedPacks));
+    localStorage.setItem('planetbloxd_packs_list', JSON.stringify(updatedPacks));
     set(state => {
       let updatedCurrentName = state.currentPackName;
       if (state.currentPackId === id) {
@@ -239,7 +239,7 @@ export const useCreatorStore = create<CreatorState>((set, get) => ({
     try {
       const now = Date.now();
       const updatedPacks = packs.map(p => p.id === currentPackId ? { ...p, lastModified: now } : p);
-      localStorage.setItem('bloxdforge_packs_list', JSON.stringify(updatedPacks));
+      localStorage.setItem('planetbloxd_packs_list', JSON.stringify(updatedPacks));
       if (files.length > 0) {
         const persistedFiles: PersistedFile[] = await Promise.all(
           files.map(async (file) => {
@@ -343,7 +343,7 @@ export const useCreatorStore = create<CreatorState>((set, get) => ({
       }
       await idbKeyval.del('remix-to-creator-session');
       try {
-        const stored = localStorage.getItem('bloxdforge_packs_list');
+        const stored = localStorage.getItem('planetbloxd_packs_list');
         if (stored) {
           set({ packs: JSON.parse(stored) });
         }
@@ -732,7 +732,7 @@ export const useCreatorStore = create<CreatorState>((set, get) => ({
     const { files, edits, currentPackName } = get();
     if (files.length === 0) return;
     const zip = new JSZip();
-    const packName = currentPackName || "BloxdForge_Pack";
+    const packName = currentPackName || "PlanetBloxd_Pack";
     for (const file of files) {
       let pathInZip = file.webkitRelativePath || file.name;
       if (pathInZip.startsWith(packName + '/')) {

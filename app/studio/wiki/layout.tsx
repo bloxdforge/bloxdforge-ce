@@ -26,12 +26,12 @@ const breadcrumbSchema = {
     "@type": "ListItem",
     "position": 1,
     "name": "Studio",
-    "item": "https://www.bloxdforge.com/studio"
+    "item": "https://planet-bloxd.vercel.app/studio"
   },{
     "@type": "ListItem",
     "position": 2,
     "name": "Resources",
-    "item": "https://www.bloxdforge.com/studio/wiki"
+    "item": "https://planet-bloxd.vercel.app/studio/wiki"
   }]
 };
 export default function WikiLayout({ children }: { children: React.ReactNode }) {

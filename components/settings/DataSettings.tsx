@@ -26,7 +26,7 @@ export default function DataSettings() {
     setConfirmPackDeletion
   } = useSettingsStore();
   const clearCache = () => {
-    localStorage.removeItem("bloxdforge_docs_cache");
+    localStorage.removeItem("planetbloxd_docs_cache");
     toast.success("Documentation cache cleared.");
   };
   return (
@@ -69,7 +69,7 @@ export default function DataSettings() {
           <div className="mt-0.5 text-blue-400"><LifeBuoy size={24} /></div>
           <div className="text-sm text-blue-200">
             <span className="font-bold block mb-1">Privacy Note</span>
-            BloxdForge operates primarily client-side. Your textures, scripts, and settings are stored in your browser&apos;s LocalStorage. Clearing your browser data will reset this application.
+            PlanetBloxd operates primarily client-side. Your textures, scripts, and settings are stored in your browser&apos;s LocalStorage. Clearing your browser data will reset this application.
           </div>
         </div>
       </div>

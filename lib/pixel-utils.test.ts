@@ -88,9 +88,9 @@ describe('pixel-utils', () => {
   });
   describe('HSV conversions', () => {
     it('should accurately convert back and forth between hex and HSV', () => {
-      const hsv = hexToHsv('#ff6b39');
+      const hsv = hexToHsv('#7c5cff');
       const backToHex = hsvToHex(hsv.h, hsv.s, hsv.v);
-      expect(backToHex).toBe('#ff6b39');
+      expect(backToHex).toBe('#7c5cff');
       const whiteHsv = hexToHsv('#ffffff');
       expect(whiteHsv.v).toBe(100);
       expect(whiteHsv.s).toBe(0);

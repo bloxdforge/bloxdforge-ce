@@ -77,14 +77,14 @@ export default function LogoContestModal({ isOpen, onClose, requireReadDelay = f
               <Crown className="text-primary" size={20} />
             </div>
             <div>
-              <h2 id="logo-contest-title" className="text-xl font-bold text-white">2026 BloxdForge Logo Contest</h2>
+              <h2 id="logo-contest-title" className="text-xl font-bold text-white">2026 PlanetBloxd Logo Contest</h2>
               <p className="text-sm text-text-muted">Feb 12, 2026 to Feb 28, 2026</p>
             </div>
           </div>
           <div className="flex items-center gap-2">
             <EventShareButton
-              eventTitle="2026 BloxdForge Logo Contest"
-              eventDescription="Shape BloxdForge's visual identity! Submit a 500x500px logo to represent our community. Winner receives 30 SGD Steam gift card + permanent site recognition."
+              eventTitle="2026 PlanetBloxd Logo Contest"
+              eventDescription="Shape PlanetBloxd's visual identity! Submit a 500x500px logo to represent our community. Winner receives 30 SGD Steam gift card + permanent site recognition."
               eventId={eventId}
             />
             <button
@@ -105,7 +105,7 @@ export default function LogoContestModal({ isOpen, onClose, requireReadDelay = f
                 Design Brief
               </div>
               <p className="text-white font-semibold">500x500 pixels, square format</p>
-              <p className="text-sm text-text-muted">Create a clean logo that captures the essence of BloxdForge: our community, creativity, and passion for gaming.</p>
+              <p className="text-sm text-text-muted">Create a clean logo that captures the essence of PlanetBloxd: our community, creativity, and passion for gaming.</p>
             </div>
             <div className="bg-surface border border-surface-border rounded-xl p-4 space-y-2">
               <div className="flex items-center gap-2 text-sm text-text-muted">

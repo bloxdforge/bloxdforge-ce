@@ -573,7 +573,7 @@ function WorkshopContent() {
                   <div className="absolute right-0 mt-2 w-48 p-3 bg-black/90 backdrop-blur-md border border-white/10 rounded-lg shadow-xl opacity-0 group-hover/ai:opacity-100 transition-opacity duration-200 pointer-events-none group-hover/ai:pointer-events-auto z-40">
                       <div className="flex items-start gap-2">
                           <p className="text-[10px] leading-relaxed text-gray-300">
-                              BloxdForge shuns creations that use AI to misrepresent their work or may not work as expected.
+                              PlanetBloxd shuns creations that use AI to misrepresent their work or may not work as expected.
                           </p>
                       </div>
                   </div>
@@ -655,7 +655,7 @@ function WorkshopContent() {
                   <div className="absolute right-0 mt-2 w-48 p-3 bg-black/90 backdrop-blur-md border border-white/10 rounded-lg shadow-xl opacity-0 group-hover/ai:opacity-100 transition-opacity duration-200 pointer-events-none group-hover/ai:pointer-events-auto z-40">
                       <div className="flex items-start gap-2">
                           <p className="text-[10px] leading-relaxed text-gray-300">
-                              BloxdForge shuns creations that use AI to misrepresent their work or may not work as expected.
+                              PlanetBloxd shuns creations that use AI to misrepresent their work or may not work as expected.
                           </p>
                       </div>
                   </div>
@@ -758,7 +758,7 @@ function WorkshopContent() {
                   <div className="absolute right-0 mt-2 w-48 p-3 bg-black/90 backdrop-blur-md border border-white/10 rounded-lg shadow-xl opacity-0 group-hover/ai:opacity-100 transition-opacity duration-200 pointer-events-none group-hover/ai:pointer-events-auto z-40">
                       <div className="flex items-start gap-2">
                           <p className="text-[10px] leading-relaxed text-gray-300">
-                              BloxdForge shuns creations that use AI to misrepresent their work or may not work as expected.
+                              PlanetBloxd shuns creations that use AI to misrepresent their work or may not work as expected.
                           </p>
                       </div>
                   </div>

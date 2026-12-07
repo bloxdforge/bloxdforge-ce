@@ -1,5 +1,5 @@
 {
-  "name": "bloxdforge",
+  "name": "planetbloxd",
   "version": "2.0.0",
   "private": true,
   "scripts": {
@@ -16,6 +16,8 @@
     "@monaco-editor/react": "^4.7.0",
     "@react-three/drei": "^10.7.7",
     "@react-three/fiber": "^9.4.2",
+    "@supabase/ssr": "^0.5.2",
+    "@supabase/supabase-js": "^2.45.4",
     "@types/three": "^0.182.0",
     "acorn": "^8.16.0",
     "avsc": "^5.7.9",

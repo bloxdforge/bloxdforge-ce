@@ -41,10 +41,10 @@
   --hairline-strong: #3a3939;
   --text-muted: #a8a29e;
   --text-subtle: #6b6866;
-  --primary: #ff6b39;
-  --primary-hover: #ff8c5a;
-  --accent: #e55a2e;
-  --ring: rgba(255, 107, 57, 0.4);
+  --primary: #7c5cff;
+  --primary-hover: #9b7cff;
+  --accent: #6a3df0;
+  --ring: rgba(124, 92, 255, 0.4);
   --ease-standard: cubic-bezier(0.16, 1, 0.3, 1);
   --duration-fast: 150ms;
   --duration-normal: 200ms;

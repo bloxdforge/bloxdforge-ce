@@ -62,9 +62,9 @@ const nextConfig: NextConfig = {
       "default-src 'self'",
       "script-src 'self' 'unsafe-inline' 'wasm-unsafe-eval' blob: https://challenges.cloudflare.com https://www.gstatic.com https://cdn.babylonjs.com",
       "style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://challenges.cloudflare.com",
-      "img-src 'self' data: https: blob: https://i.imgur.com https://*.vercel.app https://bloxdhub.com",
+      "img-src 'self' data: https: blob: https://i.imgur.com https://*.vercel.app https://bloxdhub.com https://*.supabase.co",
       "font-src 'self' data: https://fonts.gstatic.com https://fonts.googleapis.com",
-      "connect-src 'self' blob: https://openrouter.ai https://challenges.cloudflare.com https://bloxdhub.com https://www.gstatic.com https://cdn.babylonjs.com",
+      "connect-src 'self' blob: https://openrouter.ai https://challenges.cloudflare.com https://bloxdhub.com https://www.gstatic.com https://cdn.babylonjs.com https://*.supabase.co",
       "worker-src 'self' blob: data:",
       "child-src 'self' blob:",
       "frame-src 'self' https://bloxd.io https://*.bloxd.io https://challenges.cloudflare.com https://web.blockbench.net",
@@ -78,9 +78,9 @@ const nextConfig: NextConfig = {
       "default-src 'self'",
       "script-src 'self' 'unsafe-inline' 'unsafe-eval' 'wasm-unsafe-eval' blob: https://challenges.cloudflare.com https://www.gstatic.com https://cdn.babylonjs.com",
       "style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://challenges.cloudflare.com",
-      "img-src 'self' data: https: blob: https://i.imgur.com https://*.vercel.app https://bloxdhub.com",
+      "img-src 'self' data: https: blob: https://i.imgur.com https://*.vercel.app https://bloxdhub.com https://*.supabase.co",
       "font-src 'self' data: https://fonts.gstatic.com https://fonts.googleapis.com",
-      "connect-src 'self' blob: https://openrouter.ai https://challenges.cloudflare.com https://bloxdhub.com https://www.gstatic.com https://cdn.babylonjs.com",
+      "connect-src 'self' blob: https://openrouter.ai https://challenges.cloudflare.com https://bloxdhub.com https://www.gstatic.com https://cdn.babylonjs.com https://*.supabase.co",
       "worker-src 'self' blob: data:",
       "child-src 'self' blob:",
       "frame-src 'self' https://bloxd.io https://*.bloxd.io https://challenges.cloudflare.com https://web.blockbench.net",
@@ -122,17 +122,6 @@ const nextConfig: NextConfig = {
   },
   async redirects() {
     return [
-      {
-        source: '/:path*',
-        has: [
-          {
-            type: 'host',
-            value: 'bloxdforge.com',
-          },
-        ],
-        destination: 'https://www.bloxdforge.com/:path*',
-        permanent: true,
-      },
       { source: '/app', destination: '/studio', permanent: true },
       { source: '/mobile', destination: '/studio', permanent: true },
       { source: '/app/assets/:path*', destination: '/studio/workshop', permanent: true },

@@ -28,12 +28,12 @@ export const metadata: Metadata = {
     'bloxd.io gameplay guide',
   ],
   alternates: {
-    canonical: 'https://www.bloxdforge.com/studio/wiki/building-hub',
+    canonical: 'https://planet-bloxd.vercel.app/studio/wiki/building-hub',
   },
   openGraph: {
     title: 'Building Hub - Master Bloxd.io Construction & Survival',
     description: 'Master building, survival, and combat in Bloxd.io with comprehensive guides and strategies.',
-    url: 'https://www.bloxdforge.com/studio/wiki/building-hub',
+    url: 'https://planet-bloxd.vercel.app/studio/wiki/building-hub',
     type: 'website',
   },
 };

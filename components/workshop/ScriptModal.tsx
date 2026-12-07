@@ -57,7 +57,7 @@ export default function ScriptModal({ isOpen, onClose, script }: ScriptModalProp
   };
   const handleOpenInEditor = () => {
     if (script) {
-        localStorage.setItem("bloxdforge_current_script", script.code);
+        localStorage.setItem("planetbloxd_current_script", script.code);
         onClose();
         router.push('/studio/world-tools');
         toast.success("Script loaded into editor!");

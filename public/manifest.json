@@ -1,12 +1,12 @@
 {
-  "name": "BloxdForge Studio - Bloxd.io Tools & Mods",
-  "short_name": "BloxdForge",
+  "name": "PlanetBloxd Studio - Bloxd.io Tools & Mods",
+  "short_name": "PlanetBloxd",
   "description": "The ultimate utility suite for Bloxd.io. Create texture packs, write scripts with AI, and download community mods. Free browser-based tools for builders and players.",
   "start_url": "/studio",
   "scope": "/studio",
   "display": "standalone",
   "background_color": "#0a0a0a",
-  "theme_color": "#ff6b39",
+  "theme_color": "#7c5cff",
   "orientation": "any",
   "categories": ["games", "utilities", "entertainment", "productivity"],
   "lang": "en-US",
@@ -51,7 +51,7 @@
       "sizes": "1200x630",
       "type": "image/png",
       "form_factor": "wide",
-      "label": "BloxdForge Studio Interface"
+      "label": "PlanetBloxd Studio Interface"
     }
   ],
   "shortcuts": [

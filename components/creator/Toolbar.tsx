@@ -37,11 +37,11 @@ import {
 import toast from "react-hot-toast";
 import CustomColorPicker from "./CustomColorPicker";
 export type ToolType = 'pencil' | 'eraser' | 'picker' | 'lighten' | 'darken' | 'rect' | 'circle' | 'triangle' | 'fill' | 'marquee';
-const PALETTE_KEY = 'bloxdforge_palette';
-const PALETTE_BACKUP_KEY = 'bloxdforge_palette_backup';
+const PALETTE_KEY = 'planetbloxd_palette';
+const PALETTE_BACKUP_KEY = 'planetbloxd_palette_backup';
 const MAX_PALETTE_SIZE = 500;
 const DEFAULT_PALETTE = [
-  '#ff6b39', '#ffffff', '#000000', '#888888', 
+  '#7c5cff', '#ffffff', '#000000', '#888888', 
   '#ff0000', '#00ff00', '#0000ff', '#ffff00'
 ];
 function loadPalette(): string[] {

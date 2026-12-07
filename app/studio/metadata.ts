@@ -17,14 +17,14 @@
 import { Metadata } from 'next'
 export const studioMetadata: Metadata = {
   title: 'Studio',
-  description: 'BloxdForge Studio - Your central hub for Bloxd.io tools. Access the Workshop, Texture Creator, Remix Studio, World Tools, and Resources all in one place.',
+  description: 'PlanetBloxd Studio - Your central hub for Bloxd.io tools. Access the Workshop, Texture Creator, Remix Studio, World Tools, and Resources all in one place.',
   alternates: {
-    canonical: 'https://www.bloxdforge.com/studio',
+    canonical: 'https://planet-bloxd.vercel.app/studio',
   },
   openGraph: {
-    title: 'BloxdForge Studio - Your Bloxd.io Command Center',
-    description: 'Access all BloxdForge tools in one place: Workshop, Texture Creator, World Tools, and comprehensive guides.',
-    url: 'https://www.bloxdforge.com/studio',
+    title: 'PlanetBloxd Studio - Your Bloxd.io Command Center',
+    description: 'Access all PlanetBloxd tools in one place: Workshop, Texture Creator, World Tools, and comprehensive guides.',
+    url: 'https://planet-bloxd.vercel.app/studio',
     type: 'website',
   },
 }
@@ -41,12 +41,12 @@ export const workshopMetadata: Metadata = {
     'bloxd resource packs',
   ],
   alternates: {
-    canonical: 'https://www.bloxdforge.com/studio/workshop',
+    canonical: 'https://planet-bloxd.vercel.app/studio/workshop',
   },
   openGraph: {
     title: 'Workshop - Bloxd.io Community Mods & Assets',
     description: 'Download free texture packs, schematics, and scripts created by the Bloxd.io community.',
-    url: 'https://www.bloxdforge.com/studio/workshop',
+    url: 'https://planet-bloxd.vercel.app/studio/workshop',
     type: 'website',
   },
 }
@@ -62,12 +62,12 @@ export const creatorMetadata: Metadata = {
     'edit bloxd textures online',
   ],
   alternates: {
-    canonical: 'https://www.bloxdforge.com/studio/creator',
+    canonical: 'https://planet-bloxd.vercel.app/studio/creator',
   },
   openGraph: {
     title: 'Texture Creator - Make Custom Bloxd.io Texture Packs',
     description: 'Free online texture editor for Bloxd.io. Create custom texture packs with real-time preview.',
-    url: 'https://www.bloxdforge.com/studio/creator',
+    url: 'https://planet-bloxd.vercel.app/studio/creator',
     type: 'website',
   },
 }
@@ -82,12 +82,12 @@ export const remixMetadata: Metadata = {
     'bloxd pack customizer',
   ],
   alternates: {
-    canonical: 'https://www.bloxdforge.com/studio/remix',
+    canonical: 'https://planet-bloxd.vercel.app/studio/remix',
   },
   openGraph: {
     title: 'Remix Studio - Customize Bloxd.io Texture Packs',
     description: 'Remix and customize texture packs for Bloxd.io. Create unique variations easily.',
-    url: 'https://www.bloxdforge.com/studio/remix',
+    url: 'https://planet-bloxd.vercel.app/studio/remix',
     type: 'website',
   },
 }
@@ -103,18 +103,18 @@ export const worldToolsMetadata: Metadata = {
     'bloxd building commands',
   ],
   alternates: {
-    canonical: 'https://www.bloxdforge.com/studio/world-tools',
+    canonical: 'https://planet-bloxd.vercel.app/studio/world-tools',
   },
   openGraph: {
     title: 'World Tools - Bloxd.io Scripts & Commands',
     description: 'World edit commands and scripts for Bloxd.io. AI-powered tools for builders.',
-    url: 'https://www.bloxdforge.com/studio/world-tools',
+    url: 'https://planet-bloxd.vercel.app/studio/world-tools',
     type: 'website',
   },
 }
 export const wikiMetadata: Metadata = {
   title: 'Blogs & Guides - Learn Bloxd.io',
-  description: 'Comprehensive guides and tutorials for Bloxd.io. Learn building techniques, PVP strategies, survival tips, and how to use BloxdForge tools.',
+  description: 'Comprehensive guides and tutorials for Bloxd.io. Learn building techniques, PVP strategies, survival tips, and how to use PlanetBloxd tools.',
   keywords: [
     'bloxd.io wiki',
     'bloxd guide',
@@ -125,12 +125,12 @@ export const wikiMetadata: Metadata = {
     'how to play bloxd',
   ],
   alternates: {
-    canonical: 'https://www.bloxdforge.com/studio/wiki',
+    canonical: 'https://planet-bloxd.vercel.app/studio/wiki',
   },
   openGraph: {
     title: 'Blogs & Guides - Learn Bloxd.io Strategies',
     description: 'Comprehensive guides for Bloxd.io: building techniques, PVP strategies, survival tips, and tool tutorials.',
-    url: 'https://www.bloxdforge.com/studio/wiki',
+    url: 'https://planet-bloxd.vercel.app/studio/wiki',
     type: 'website',
   },
 }
@@ -146,12 +146,12 @@ export const gameWikiMetadata: Metadata = {
     'bloxd.io reference',
   ],
   alternates: {
-    canonical: 'https://www.bloxdforge.com/studio/wiki/game-wiki',
+    canonical: 'https://planet-bloxd.vercel.app/studio/wiki/game-wiki',
   },
   openGraph: {
     title: 'Game Wiki - Bloxd.io Items & Mechanics Reference',
     description: 'Complete Bloxd.io game wiki with searchable items, blocks, crafting recipes, and game mechanics.',
-    url: 'https://www.bloxdforge.com/studio/wiki/game-wiki',
+    url: 'https://planet-bloxd.vercel.app/studio/wiki/game-wiki',
     type: 'website',
   },
 }
@@ -167,12 +167,12 @@ export const apiDocsMetadata: Metadata = {
     'bloxd.io api reference',
   ],
   alternates: {
-    canonical: 'https://www.bloxdforge.com/studio/wiki/api-docs',
+    canonical: 'https://planet-bloxd.vercel.app/studio/wiki/api-docs',
   },
   openGraph: {
     title: 'API Docs - Bloxd.io Code Blocks Reference',
     description: 'Official Bloxd.io Code Blocks API documentation with functions, events, and examples.',
-    url: 'https://www.bloxdforge.com/studio/wiki/api-docs',
+    url: 'https://planet-bloxd.vercel.app/studio/wiki/api-docs',
     type: 'website',
   },
 }
@@ -186,12 +186,12 @@ export const recorderMetadata: Metadata = {
     'record bloxd.io',
   ],
   alternates: {
-    canonical: 'https://www.bloxdforge.com/recorder',
+    canonical: 'https://planet-bloxd.vercel.app/recorder',
   },
   openGraph: {
     title: 'Screen Recorder - Record Bloxd.io Gameplay',
     description: 'Free browser-based screen recorder for Bloxd.io. No downloads, record directly in your browser.',
-    url: 'https://www.bloxdforge.com/recorder',
+    url: 'https://planet-bloxd.vercel.app/recorder',
     type: 'website',
   },
 }
@@ -210,39 +210,39 @@ export const guideMetadata: Record<string, Metadata> = {
       'bloxd.io how to start',
     ],
     alternates: {
-      canonical: 'https://www.bloxdforge.com/studio/wiki/guides/starter-guide',
+      canonical: 'https://planet-bloxd.vercel.app/studio/wiki/guides/starter-guide',
     },
   },
-  'bloxdforge-versions': {
-    title: 'BloxdForge Version History - Evolution from Desktop to Web',
-    description: 'Complete history of BloxdForge evolution: v1 PyInstaller desktop app, v2 Electron, v3 web platform, to the modern Next.js PWA. Learn about features, improvements, and migration.',
+  'planetbloxd-versions': {
+    title: 'PlanetBloxd Version History - Evolution from Desktop to Web',
+    description: 'Complete history of PlanetBloxd evolution: v1 PyInstaller desktop app, v2 Electron, v3 web platform, to the modern Next.js PWA. Learn about features, improvements, and migration.',
     keywords: [
-      'bloxdforge versions',
-      'bloxdforge history',
-      'bloxdforge evolution',
-      'bloxdforge v1 v2 v3',
-      'bloxdforge desktop app',
-      'bloxdforge pwa',
-      'bloxdforge changelog',
+      'planetbloxd versions',
+      'planetbloxd history',
+      'planetbloxd evolution',
+      'planetbloxd v1 v2 v3',
+      'planetbloxd desktop app',
+      'planetbloxd pwa',
+      'planetbloxd changelog',
     ],
     alternates: {
-      canonical: 'https://www.bloxdforge.com/studio/wiki/guides/bloxdforge-versions',
+      canonical: 'https://planet-bloxd.vercel.app/studio/wiki/guides/planetbloxd-versions',
     },
   },
-  'why-choose-bloxdforge': {
-    title: 'BloxdForge vs Bloxdhub vs Bloxdium - Which is Best? 2026',
-    description: 'Comprehensive comparison: BloxdForge vs Bloxdhub vs Bloxdium. Compare features, texture creators, workshops, script editors, performance, and pricing. Find the best Bloxd.io tool for you.',
+  'why-choose-planetbloxd': {
+    title: 'PlanetBloxd vs Bloxdhub vs Bloxdium - Which is Best? 2026',
+    description: 'Comprehensive comparison: PlanetBloxd vs Bloxdhub vs Bloxdium. Compare features, texture creators, workshops, script editors, performance, and pricing. Find the best Bloxd.io tool for you.',
     keywords: [
-      'bloxdforge vs bloxdhub',
-      'bloxdforge vs bloxdium',
+      'planetbloxd vs bloxdhub',
+      'planetbloxd vs bloxdium',
       'bloxdhub vs bloxdium',
       'best bloxd.io tool',
       'bloxd.io editor comparison',
       'bloxd texture pack maker comparison',
-      'bloxdforge features',
+      'planetbloxd features',
     ],
     alternates: {
-      canonical: 'https://www.bloxdforge.com/studio/wiki/guides/why-choose-bloxdforge',
+      canonical: 'https://planet-bloxd.vercel.app/studio/wiki/guides/why-choose-planetbloxd',
     },
   },
   'texture-guide': {
@@ -258,7 +258,7 @@ export const guideMetadata: Record<string, Metadata> = {
       'bloxd texture format',
     ],
     alternates: {
-      canonical: 'https://www.bloxdforge.com/studio/wiki/guides/texture-guide',
+      canonical: 'https://planet-bloxd.vercel.app/studio/wiki/guides/texture-guide',
     },
   },
   'modeling-guide': {
@@ -274,7 +274,7 @@ export const guideMetadata: Record<string, Metadata> = {
       'bloxd 3d modeling',
     ],
     alternates: {
-      canonical: 'https://www.bloxdforge.com/studio/wiki/guides/modeling-guide',
+      canonical: 'https://planet-bloxd.vercel.app/studio/wiki/guides/modeling-guide',
     },
   },
   'optimization-guide': {
@@ -290,7 +290,7 @@ export const guideMetadata: Record<string, Metadata> = {
       'optimize bloxd performance',
     ],
     alternates: {
-      canonical: 'https://www.bloxdforge.com/studio/wiki/guides/optimization-guide',
+      canonical: 'https://planet-bloxd.vercel.app/studio/wiki/guides/optimization-guide',
     },
   },
   'coding-guide': {
@@ -306,7 +306,7 @@ export const guideMetadata: Record<string, Metadata> = {
       'bloxd.io coding',
     ],
     alternates: {
-      canonical: 'https://www.bloxdforge.com/studio/wiki/guides/coding-guide',
+      canonical: 'https://planet-bloxd.vercel.app/studio/wiki/guides/coding-guide',
     },
   },
   'survival-mode-strategies': {
@@ -322,7 +322,7 @@ export const guideMetadata: Record<string, Metadata> = {
       'bloxd survival tips',
     ],
     alternates: {
-      canonical: 'https://www.bloxdforge.com/studio/wiki/guides/survival-mode-strategies',
+      canonical: 'https://planet-bloxd.vercel.app/studio/wiki/guides/survival-mode-strategies',
     },
   },
   'resource-gathering': {
@@ -338,7 +338,7 @@ export const guideMetadata: Record<string, Metadata> = {
       'bloxd.io crafting materials',
     ],
     alternates: {
-      canonical: 'https://www.bloxdforge.com/studio/wiki/guides/resource-gathering',
+      canonical: 'https://planet-bloxd.vercel.app/studio/wiki/guides/resource-gathering',
     },
   },
   'building-techniques': {
@@ -354,7 +354,7 @@ export const guideMetadata: Record<string, Metadata> = {
       'bloxd building ideas',
     ],
     alternates: {
-      canonical: 'https://www.bloxdforge.com/studio/wiki/guides/building-techniques',
+      canonical: 'https://planet-bloxd.vercel.app/studio/wiki/guides/building-techniques',
     },
   },
   'combat-pvp-strategies': {
@@ -370,7 +370,7 @@ export const guideMetadata: Record<string, Metadata> = {
       'bloxd combat tips',
     ],
     alternates: {
-      canonical: 'https://www.bloxdforge.com/studio/wiki/guides/combat-pvp-strategies',
+      canonical: 'https://planet-bloxd.vercel.app/studio/wiki/guides/combat-pvp-strategies',
     },
   },
   'game-modes-guide': {
@@ -386,7 +386,7 @@ export const guideMetadata: Record<string, Metadata> = {
       'bloxd game mode tips',
     ],
     alternates: {
-      canonical: 'https://www.bloxdforge.com/studio/wiki/guides/game-modes-guide',
+      canonical: 'https://planet-bloxd.vercel.app/studio/wiki/guides/game-modes-guide',
     },
   },
   'bedwars-strategies': {
@@ -402,7 +402,7 @@ export const guideMetadata: Record<string, Metadata> = {
       'win bedwars bloxd',
     ],
     alternates: {
-      canonical: 'https://www.bloxdforge.com/studio/wiki/guides/bedwars-strategies',
+      canonical: 'https://planet-bloxd.vercel.app/studio/wiki/guides/bedwars-strategies',
     },
   },
   'sky-wars-strategies': {
@@ -418,7 +418,7 @@ export const guideMetadata: Record<string, Metadata> = {
       'win sky wars bloxd',
     ],
     alternates: {
-      canonical: 'https://www.bloxdforge.com/studio/wiki/guides/sky-wars-strategies',
+      canonical: 'https://planet-bloxd.vercel.app/studio/wiki/guides/sky-wars-strategies',
     },
   },
   'infection-mode-strategies': {
@@ -434,7 +434,7 @@ export const guideMetadata: Record<string, Metadata> = {
       'bloxd infection tactics',
     ],
     alternates: {
-      canonical: 'https://www.bloxdforge.com/studio/wiki/guides/infection-mode-strategies',
+      canonical: 'https://planet-bloxd.vercel.app/studio/wiki/guides/infection-mode-strategies',
     },
   },
   'bloxd-hop-strategies': {
@@ -450,7 +450,7 @@ export const guideMetadata: Record<string, Metadata> = {
       'bloxd hop tricks',
     ],
     alternates: {
-      canonical: 'https://www.bloxdforge.com/studio/wiki/guides/bloxd-hop-strategies',
+      canonical: 'https://planet-bloxd.vercel.app/studio/wiki/guides/bloxd-hop-strategies',
     },
   },
 }

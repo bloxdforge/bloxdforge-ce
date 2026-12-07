@@ -19,9 +19,9 @@ import { ArrowLeft } from "lucide-react";
 import { Metadata } from "next";
 export const metadata: Metadata = {
   title: 'Privacy Policy',
-  description: 'BloxdForge Privacy Policy - Learn how we collect, use, and safeguard your information with a privacy-first, minimal-data approach.',
+  description: 'PlanetBloxd Privacy Policy - Learn how we collect, use, and safeguard your information with a privacy-first, minimal-data approach.',
   alternates: {
-    canonical: 'https://www.bloxdforge.com/privacy',
+    canonical: 'https://planet-bloxd.vercel.app/privacy',
   },
   robots: {
     index: true,
@@ -42,7 +42,7 @@ export default function PrivacyPage() {
           <section>
             <h2 className="text-xl font-semibold text-primary mb-4">Introduction</h2>
             <p className="text-gray-300 leading-relaxed">
-              This Privacy Policy explains how BloxdForge collects, uses, and safeguards information when you access or use our website and services.
+              This Privacy Policy explains how PlanetBloxd collects, uses, and safeguards information when you access or use our website and services.
               We are committed to protecting your privacy and handling data responsibly. We may update this policy from time to time to reflect product, legal, or operational changes.
             </p>
           </section>
@@ -61,7 +61,7 @@ export default function PrivacyPage() {
             <h2 className="text-xl font-semibold text-primary mb-4">Website Analytics</h2>
             <p className="text-gray-300 leading-relaxed mb-4">
               We use Umami Analytics, a privacy-focused analytics service, to measure anonymous website usage.
-              BloxdForge&apos;s Umami analytics data is configured by us to be stored in the European Union (EU) and is fully compliant with GDPR and other privacy regulations.
+              PlanetBloxd&apos;s Umami analytics data is configured by us to be stored in the European Union (EU) and is fully compliant with GDPR and other privacy regulations.
             </p>
             <ul className="list-disc list-inside text-gray-300 space-y-2 ml-2">
               <li>We do not use analytics data to personally identify users.</li>
@@ -71,7 +71,7 @@ export default function PrivacyPage() {
           <section>
             <h2 className="text-xl font-semibold text-primary mb-4">AI Services & Third-Party Processors</h2>
             <p className="text-gray-300 leading-relaxed mb-4">
-              BloxdForge uses third-party Artificial Intelligence (AI) providers to power the Coding Assistant.
+              PlanetBloxd uses third-party Artificial Intelligence (AI) providers to power the Coding Assistant.
             </p>
             <h3 className="font-semibold text-white mb-2">OpenRouter & Dynamic Model Routing</h3>
             <p className="text-sm text-text-muted leading-relaxed mb-3">
@@ -82,9 +82,9 @@ export default function PrivacyPage() {
               <a href="https://openrouter.ai/privacy" target="_blank" className="text-primary hover:underline ml-1">Read OpenRouter&apos;s Privacy Policy</a>.
             </p>
             <ul className="list-disc list-inside text-sm text-gray-300 space-y-1 ml-2">
-              <li><span className="font-medium text-white">BloxdForge Large</span>: uses Nex-N2.5-Pro. For this provider, OpenRouter states: &quot;Logs: this provider may retain prompts, but does not use them for training.&quot;</li>
-              <li><span className="font-medium text-white">BloxdForge Base</span>: uses Qwen3.8 27B.</li>
-              <li><span className="font-medium text-white">BloxdForge Small</span>: uses Nex-N2.5-Mini. For this provider, OpenRouter states: &quot;Logs: this provider may retain prompts, but does not use them for training.&quot;</li>
+              <li><span className="font-medium text-white">PlanetBloxd Large</span>: uses Nex-N2.5-Pro. For this provider, OpenRouter states: &quot;Logs: this provider may retain prompts, but does not use them for training.&quot;</li>
+              <li><span className="font-medium text-white">PlanetBloxd Base</span>: uses Qwen3.8 27B.</li>
+              <li><span className="font-medium text-white">PlanetBloxd Small</span>: uses Nex-N2.5-Mini. For this provider, OpenRouter states: &quot;Logs: this provider may retain prompts, but does not use them for training.&quot;</li>
             </ul>
             <p className="text-sm text-text-muted leading-relaxed mt-4">
               If you supply your own OpenRouter API key (BYOK), you may additionally choose other OpenRouter models
@@ -96,7 +96,7 @@ export default function PrivacyPage() {
           <section>
             <h2 className="text-xl font-semibold text-primary mb-4">Local Storage & Cookies</h2>
             <p className="text-gray-300 leading-relaxed">
-              BloxdForge uses browser Local Storage to save your projects, custom settings, and preferences directly on your device.
+              PlanetBloxd uses browser Local Storage to save your projects, custom settings, and preferences directly on your device.
               We do not transmit your project files to our servers unless you explicitly choose to publish them to the Workshop.
             </p>
           </section>
@@ -104,7 +104,7 @@ export default function PrivacyPage() {
             <h2 className="text-xl font-semibold text-primary mb-4">Third-Party Services</h2>
             <p className="text-gray-300 leading-relaxed mb-4">
               Our website may include links to external websites or integrations with third-party services (such as YouTube).
-              If you access those services, their privacy practices apply, and BloxdForge is not responsible for data handling on external platforms.
+              If you access those services, their privacy practices apply, and PlanetBloxd is not responsible for data handling on external platforms.
             </p>
             <div className="bg-surface border border-surface-border p-4 rounded-lg mt-4">
               <p className="text-sm text-text-muted">

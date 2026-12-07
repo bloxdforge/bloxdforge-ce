@@ -80,7 +80,7 @@ export const CHANGELOG: ChangelogEntry[] = [
       added: [
         "You can now use the Vision AI model in the AI Assistant. You can attach up to 4 images per message, view them as thumbnails in the composer and chat history, and select a thumbnail to preview it full screen.",
         "You can now draw triangles in Texture Studio with the new Triangle tool.",
-        "You can now save up to 500 colors to a persistent palette in Texture Studio. Saved colors remain available across sessions, and BloxdForge restores them from an automatic backup if a save fails."
+        "You can now save up to 500 colors to a persistent palette in Texture Studio. Saved colors remain available across sessions, and PlanetBloxd restores them from an automatic backup if a save fails."
       ],
       improved: [
         "World Tools chat now supports multiple script tabs. You can create, rename by double-clicking, and close tabs, and the AI can list, read, and edit code in any open tab.",
@@ -110,7 +110,7 @@ export const CHANGELOG: ChangelogEntry[] = [
     type: "Patch",
     changes: {
       added: [
-        "Workshop texture pack previews now include a 3D skybox background. BloxdForge uses the pack skybox faces (px, nx, py, ny, pz, nz) when available and shows a default skybox otherwise.",
+        "Workshop texture pack previews now include a 3D skybox background. PlanetBloxd uses the pack skybox faces (px, nx, py, ny, pz, nz) when available and shows a default skybox otherwise.",
         "Workshop texture pack previews now show coal, iron, gold, diamond, emerald, lapis, and moonstone ores in the island stone layer so you can review ore textures directly."
       ]
     }
@@ -143,7 +143,7 @@ export const CHANGELOG: ChangelogEntry[] = [
     type: "Patch",
     changes: {
       improved: [
-        "The Workshop and Studio home pages now load faster. BloxdForge loads only script metadata first and loads full script details when you open a script.",
+        "The Workshop and Studio home pages now load faster. PlanetBloxd loads only script metadata first and loads full script details when you open a script.",
         "Download links now resolve faster using edge infrastructure closer to your location.",
         "Workshop data is now cached for 7 days instead of 1 hour for faster repeat visits and reduced server load.",
         "You can now use pinch-to-zoom on mobile devices.",
@@ -152,7 +152,7 @@ export const CHANGELOG: ChangelogEntry[] = [
       fixed: [
         "Fixed an issue where importing a texture pack from Remix Studio could lose files under certain timing conditions.",
         "Fixed an issue where importing very large ZIP files could crash the browser tab on low-memory devices.",
-        "Fixed an issue where chat history stopped saving when browser storage was full. BloxdForge now automatically removes older sessions to free space.",
+        "Fixed an issue where chat history stopped saving when browser storage was full. PlanetBloxd now automatically removes older sessions to free space.",
         "Fixed an issue where the Download ZIP button could leave extra elements on the page if generation failed.",
         "Fixed an issue where IndexedDB calls during server-side rendering could cause the page to hang."
       ],
@@ -191,7 +191,7 @@ export const CHANGELOG: ChangelogEntry[] = [
         "You can now adjust intensity for the Darken and Lighten tools with a slider. Thanks to @Ian for the suggestion.",
         "You can now delete folders in the file tree. Thanks to @Ian for the suggestion.",
         "Texture downloads are now more reliable with binary blob downloads. Thanks to @Ian for the suggestion.",
-        "Saved colors in Texture Studio are now persistent across sessions with no 16-color limit. If a save fails, BloxdForge restores from a backup instead of clearing the palette. Thanks to @Ian for the suggestion.",
+        "Saved colors in Texture Studio are now persistent across sessions with no 16-color limit. If a save fails, PlanetBloxd restores from a backup instead of clearing the palette. Thanks to @Ian for the suggestion.",
         "On Firefox, the color picker eyedropper now activates the canvas picker tool instead of showing a hex code prompt."
       ],
       removed: [
@@ -294,7 +294,7 @@ export const CHANGELOG: ChangelogEntry[] = [
       ],
       improved: [
         "Improved color picker accuracy in Texture Studio. You can now zoom out further.",
-        "The built-in texture pack can only be updated after Bloxd updates its public texture pack repository, because BloxdForge uses the same community-available resources."
+        "The built-in texture pack can only be updated after Bloxd updates its public texture pack repository, because PlanetBloxd uses the same community-available resources."
       ],
       fixed: [
         "Fixed lag and improved performance in Texture Studio. Thanks to @ENtheDude for reporting."
@@ -458,7 +458,7 @@ export const CHANGELOG: ChangelogEntry[] = [
     type: "Major",
     changes: {
       added: [
-        "Two new blog posts about BloxdForge.",
+        "Two new blog posts about PlanetBloxd.",
         "Enhanced secure download mechanism with improved token validation and encryption."
       ],
       improved: [
@@ -709,7 +709,7 @@ export const CHANGELOG: ChangelogEntry[] = [
     type: "Minor",
     changes: {
       added: [
-        "Installable App (PWA): You can now install BloxdForge as a desktop app via your browser."
+        "Installable App (PWA): You can now install PlanetBloxd as a desktop app via your browser."
       ],
       improved: [
         "Play Mode Persistence: Your Game Launcher workspace (Coordinates, Clipboard) is now saved between visits.",

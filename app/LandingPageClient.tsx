@@ -91,12 +91,12 @@ export default function LandingPageClient({
     }
   }, [studioVisitCount, autoRedirectToStudio]);
   useEffect(() => {
-    const storedVersion = localStorage.getItem('bloxdforge_last_version');
+    const storedVersion = localStorage.getItem('planetbloxd_last_version');
     setLastViewedVersion(storedVersion);
     const latestVersion = CHANGELOG[0]?.version;
     if (latestVersion && storedVersion !== latestVersion) {
       setShowChangelogModal(true);
-      localStorage.setItem('bloxdforge_last_version', latestVersion);
+      localStorage.setItem('planetbloxd_last_version', latestVersion);
     }
   }, []);
   const handleCloseChangelog = () => {
@@ -138,7 +138,7 @@ export default function LandingPageClient({
     };
   }, [mobileMenuOpen]);
   const platformSummary = {
-    name: "BloxdForge",
+    name: "PlanetBloxd",
     version: CHANGELOG[0]?.version,
     lastUpdate: CHANGELOG[0]?.date,
     metrics: {
@@ -152,7 +152,7 @@ export default function LandingPageClient({
     <div className="min-h-screen bg-[#050505] text-foreground selection:bg-primary/30 selection:text-white overflow-x-hidden">
       <script
         type="application/json"
-        id="bloxdforge-platform-summary"
+        id="planetbloxd-platform-summary"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(platformSummary) }}
       />
       {showRedirectModal && <AutoRedirectModal onConfirm={handleConfirmRedirect} onDecline={handleDeclineRedirect} />}
@@ -176,12 +176,12 @@ export default function LandingPageClient({
               <Image
                 loader={imageKitLoader}
                 src="/logo.svg"
-                alt="BloxdForge Logo"
+                alt="PlanetBloxd Logo"
                 fill
                 className="object-contain"
               />
             </div>
-            <span className="font-bold text-lg md:text-xl tracking-tight text-white">BloxdForge</span>
+            <span className="font-bold text-lg md:text-xl tracking-tight text-white">PlanetBloxd</span>
           </div>
           <div className="hidden md:flex items-center gap-8">
             <Link href="/studio/workshop" onClick={handleStudioLinkClick} className="text-sm font-medium text-text-muted hover:text-white transition-colors">Workshop</Link>
@@ -220,7 +220,7 @@ export default function LandingPageClient({
               <div className="relative w-8 h-8">
                 <Image loader={imageKitLoader} src="/logo.svg" alt="Logo" fill className="object-contain" />
               </div>
-              <span className="font-bold text-lg text-white">BloxdForge</span>
+              <span className="font-bold text-lg text-white">PlanetBloxd</span>
             </div>
             <button onClick={() => setMobileMenuOpen(false)} aria-label="Close menu" className="p-2 text-text-muted hover:text-white bg-white/5 rounded-full">
               <X size={20} aria-hidden="true" />
@@ -457,23 +457,23 @@ export default function LandingPageClient({
             <h2 className="text-3xl font-bold text-white mb-12 text-center">Frequently Asked Questions</h2>
             <div className="space-y-6">
               <FAQItem
-                question="Is BloxdForge safe to use?"
-                answer="Yes. BloxdForge operates entirely within your web browser. We do not require you to download any executable files, ensuring your computer stays safe from malware. All texture packs and scripts are processed locally on your device."
+                question="Is PlanetBloxd safe to use?"
+                answer="Yes. PlanetBloxd operates entirely within your web browser. We do not require you to download any executable files, ensuring your computer stays safe from malware. All texture packs and scripts are processed locally on your device."
               />
               <FAQItem
                 question="How do I install texture packs in Bloxd.io?"
-                answer="BloxdForge makes it easy. Create or download a pack in our Studio, export it as a .zip file, and then simply drag and drop that file into the Bloxd.io texture pack settings menu."
+                answer="PlanetBloxd makes it easy. Create or download a pack in our Studio, export it as a .zip file, and then simply drag and drop that file into the Bloxd.io texture pack settings menu."
               />
               <FAQItem
                 question="Does this work on mobile?"
-                answer="Absolutely. BloxdForge is fully responsive and works on mobile browsers. However, for the best experience with the detailed Texture Editor, we recommend using a tablet or desktop."
+                answer="Absolutely. PlanetBloxd is fully responsive and works on mobile browsers. However, for the best experience with the detailed Texture Editor, we recommend using a tablet or desktop."
               />
               <FAQItem
                 question="Can I get banned for using this?"
-                answer="No. BloxdForge provides utility tools like texture creation and local performance optimizations. We do not offer cheats, hacks, or competitive advantages that violate the Bloxd.io Terms of Service."
+                answer="No. PlanetBloxd provides utility tools like texture creation and local performance optimizations. We do not offer cheats, hacks, or competitive advantages that violate the Bloxd.io Terms of Service."
               />
               <FAQItem
-                question="Is BloxdForge looking for help?"
+                question="Is PlanetBloxd looking for help?"
                 answer="Yes! We are currently looking for passionate individuals to join our team, including Software Engineers and a Community & Socials Manager. Check out the Careers page in the footer for more details."
               />
             </div>
@@ -507,7 +507,7 @@ export default function LandingPageClient({
                 <div className="relative w-6 h-6 opacity-70 grayscale">
                   <Image loader={imageKitLoader} src="/logo.svg" alt="Logo" fill className="object-contain" />
                 </div>
-                <span className="font-bold text-white">BloxdForge</span>
+                <span className="font-bold text-white">PlanetBloxd</span>
               </div>
               <p className="text-xs text-text-subtle leading-relaxed max-w-[200px]">
                 The #1 utility platform for Bloxd.io. Built by the community, for the community.
@@ -529,7 +529,7 @@ export default function LandingPageClient({
                 <li><Link href="/studio/wiki/game-wiki" onClick={handleStudioLinkClick} className="hover:text-primary transition-colors">Game Wiki</Link></li>
                 <li><Link href="/studio/wiki/api-docs" onClick={handleStudioLinkClick} className="hover:text-primary transition-colors">API Docs</Link></li>
                 <li><Link href="/studio/settings?tab=support" className="hover:text-primary transition-colors">Changelog</Link></li>
-                <li><a href="https://bloxdforge.canny.io/user-feedback" target="_blank" rel="noopener noreferrer" className="hover:text-primary transition-colors">Feedback &amp; Support</a></li>
+                <li><a href="https://planetbloxd.canny.io/user-feedback" target="_blank" rel="noopener noreferrer" className="hover:text-primary transition-colors">Feedback &amp; Support</a></li>
                 <li><Link href="/careers" className="hover:text-primary transition-colors">Careers</Link></li>
                 <li><Link href="/privacy" className="hover:text-primary transition-colors">Privacy Policy</Link></li>
                 <li><Link href="/terms" className="hover:text-primary transition-colors">Terms of Service</Link></li>
@@ -543,7 +543,7 @@ export default function LandingPageClient({
             </div>
           </div>
           <div className="border-t border-white/5 pt-8 flex flex-col md:flex-row justify-between items-center gap-4 text-center md:text-left">
-            <span className="text-xs text-text-subtle">© 2026 BloxdForge. Not affiliated with Bloxd.io.</span>
+            <span className="text-xs text-text-subtle">© 2026 PlanetBloxd. Not affiliated with Bloxd.io.</span>
           </div>
         </div>
       </footer>
